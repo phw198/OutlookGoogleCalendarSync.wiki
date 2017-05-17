@@ -22,11 +22,14 @@ Create a [new Issue](../../issues/new)? Describe the problem, including:
 Locate your `OGcalsync.log` file by going to `Settings > Application Behaviour > Open Log`.  
 >Note: The OGcalsync.log file will have details of your calendar items and other attributes, depending on the logging level set.
 
-### Create a Gist
+### Create a Gist :+1:
 These can be public (your files can be seen against your profile) or private (only those with the link can see it).
 * Create a [new gist](https://gist.github.com/), paste in your `OGcalsync.log` contents and save it.
    * If it's *public*, copy the URL to the comment of the Issue it's related to.
    * If it's *private*, [contact me directly](https://github.com/phw198) with the URL.
+
+### Attach File
+Attach the file directly to the Issue. This will require you to change the filename extension from `.log` to `.txt`.
 
 ### Upload to Developer's Google Drive
 Post to my Google Drive via [CloudWok](http://cwok.me/u/OMrl) 
