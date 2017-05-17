@@ -2,20 +2,21 @@
 
 A lot of work has gone into this project, aiming to cater for many different versions of Outlook and types of usage. If you discover a bug, please help squash it! :beetle: 
 
-1. Make sure you are using the [latest release](https://github.com/phw198/OutlookGoogleCalendarSync/releases/latest) (alpha if available).
-1. [Search existing Issues](https://github.com/phw198/OutlookGoogleCalendarSync/issues) - see if it's already been reported.
+1. Make sure you are using the [latest release](../../releases/latest) (alpha if available).
+1. [Search existing Issues](../../issues) - see if it's already been reported.
    * There may already be a hotfix available.
    * You may be able to add value information to help fix it!
    * Subscribe to the Issue to receive update notifications.
 1. Reckon it's a brand new Issue? Read on to log it!
 
 ## Submitting an Issue
-Create a [new Issue](https://github.com/phw198/OutlookGoogleCalendarSync/issues/new)? Describe the problem, including:
+Create a [new Issue](../../issues/new)? Describe the problem, including:
 1. Version of OGCS
 1. What you did to produce the problem
 1. Does it repeatedly happen/is it a reproducible issue 
 1. **Include your log file** (see below)
-1. Don't upload the settings.xml file unless requested, and make sure you remove the RefreshToken value before uploading (this is your private key to update your Google account)
+
+:warning: Don't upload the settings.xml file unless requested, and make sure you remove the RefreshToken value before uploading (this is your private key to update your Google account).
     
 ## Posting Your OGcalsync.log File
 Locate your `OGcalsync.log` file by going to `Settings > Application Behaviour > Open Log`.  
