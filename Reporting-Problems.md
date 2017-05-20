@@ -3,6 +3,7 @@
 A lot of work has gone into this project, aiming to cater for many different versions of Outlook and types of usage. If you discover a bug, please help squash it! :beetle: 
 
 1. Make sure you are using the [latest release](../../releases/latest) (alpha if available).
+   * Upgrade through OGCS by going to `About > Check For Update`
 1. [Search existing Issues](../../issues) - see if it's already been reported.
    * There may already be a hotfix available.
    * You may be able to add value information to help fix it!
@@ -18,10 +19,15 @@ Create a [new Issue](../../issues/new)? Describe the problem, including:
 
 :warning: Don't upload the settings.xml file unless requested, and make sure you remove the RefreshToken value before uploading (this is your private key to update your Google account).
     
-## Posting Your OGcalsync.log File
-Locate your `OGcalsync.log` file by going to `Settings > Application Behaviour > Open Log`.  
+## Locating Your OGcalsync.log File
 >Note: The OGcalsync.log file will have details of your calendar items and other attributes, depending on the logging level set.
 
+If OGCS can be opened, go to `Settings > Application Behaviour > Open Log`.  
+Otherwise open Windows Explorer and in the address bar enter `%APPDATA%\Outlook Google Calendar Sync`.
+![](../../raw/master/docs/images/wiki/win_explorer_log.png)  
+:spiral_notepad: If you're running in *portable* mode, then navigate to wherever you are running OGCS from.
+
+## Posting Your OGcalsync.log File
 ### Create a Gist :+1:
 These can be public (your files can be seen against your profile) or private (only those with the link can see it).
 * Create a [new gist](https://gist.github.com/), paste in your `OGcalsync.log` contents and save it.
