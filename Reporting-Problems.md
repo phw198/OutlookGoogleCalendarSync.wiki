@@ -24,7 +24,7 @@ Create a [new Issue](../../issues/new)? Describe the problem, including:
 
 If OGCS can be opened, go to `Settings > Application Behaviour > Open Log`.  
 Otherwise open Windows Explorer and in the address bar enter `%APPDATA%\Outlook Google Calendar Sync`.
-![](../../raw/master/docs/images/wiki/win_explorer_log.png)  
+![](https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/images/wiki/win_explorer_log.png)  
 :spiral_notepad: If you're running in *portable* mode, then navigate to wherever you are running OGCS from.
 
 ## Posting Your OGcalsync.log File
