@@ -2,16 +2,16 @@
 
 A lot of work has gone into this project, aiming to cater for many different versions of Outlook and types of usage. If you discover a bug, please help squash it! :beetle: 
 
-1. Make sure you are using the [latest release](../../releases/latest) (alpha if available).
+1. Make sure you are using the [latest release](../releases/latest) (alpha if available).
    * Upgrade through OGCS by going to `About > Check For Update`
-1. [Search existing Issues](../../issues) - see if it's already been reported.
+1. [Search existing Issues](../issues) - see if it's already been reported.
    * There may already be a hotfix available.
    * You may be able to add value information to help fix it!
    * Subscribe to the Issue to receive update notifications.
 1. Reckon it's a brand new Issue? Read on to log it!
 
 ## Submitting an Issue
-Create a [new Issue](../../issues/new)? Describe the problem, including:
+Create a [new Issue](../issues/new)? Describe the problem, including:
 1. Version of OGCS
 1. What you did to produce the problem
 1. Does it repeatedly happen/is it a reproducible issue 
