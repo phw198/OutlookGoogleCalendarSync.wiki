@@ -23,7 +23,7 @@ Create a [new Issue](../../issues/new)? Describe the problem, including:
 >Note: The OGcalsync.log file will have details of your calendar items and other attributes, depending on the logging level set.
 
 If OGCS can be opened, go to `Settings > Application Behaviour > Open Log`.  
-Otherwise open Windows Explorer and in the address bar enter `%APPDATA%\Outlook Google Calendar Sync`.
+Otherwise open Windows Explorer and in the address bar enter `%APPDATA%\Outlook Google Calendar Sync`.  
 ![](https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/images/wiki/win_explorer_log.png)  
 :spiral_notepad: If you're running in *portable* mode, then navigate to wherever you are running OGCS from.
 
@@ -48,9 +48,11 @@ If the issue requires a fix, a hotfix exe will be posted to the Issue page. To t
 * Find the location where the application executable is running from
    * Run the OGCS application and go to the "About" tab
    * Double-click the "Running From" value to open the path in Windows Explorer
-	* If you have a ClickOnce installation, the directory will be something like `C:\Users\<userid>\AppData\Local\Apps\2.0\O34TLCEP.AVN\H5RWTN0D.K7V\outl..tion_a30846ba3587a523_0001.0002_913f995a9a064b8b`
+	* The directory will be something like:  
+For a GitHub install: `C:\Users\<userid>\AppData\Local\OutlookGoogleCalendarSync\app-<release>`  
+For a CodePlex install:  `C:\Users\<userid>\AppData\Local\Apps\2.0\O34TLCEP.AVN\H5RWTN0D.K7V\outl..tion_a30846ba3587a523_0001.0002_913f995a9a064b8b`
 * Exit the OGCS application.
 * Copy or rename your existing OutlookGoogleCalendarSync.exe file
-* Download the hotfix and copy it to your application directory
+* Download the hotfix zip file and extract it to your application directory
 * Run the application
-* Confirm in the "About" tab, the version shows the hotfix number eg. `v2.3.3.1`
+* Confirm in the "About" tab the version shows the hotfix number eg. `v2.3.3.1`
