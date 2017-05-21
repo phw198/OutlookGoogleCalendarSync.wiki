@@ -28,6 +28,6 @@ There are several guides out there that have kindly written this up:
 * [WikiHow](http://www.wikihow.com/Sync-Google-Calendar-with-Outlook#Syncing_Between_Outlook_and_Google_sub)
 
 ## Security Alert Suppression
-Although there is a bit more [flexibility](FAQs-_-Known-Issues#security) on the management of security popups in 2007 and later, there are some free third party tools that may help:
+Although there is a bit more [flexibility](FAQs#what-is-this-security-pop-up-i-keep-getting) on the management of security popups in 2007 and later, there are some free third party tools that may help:
 * [Advanced Security for Outlook](https___www.mapilab.com_outlook_security_) - tested on 2003 and works very well **<Recommended>**
 * [ClickYes](http___www.contextmagic.com_express-clickyes_) - untested
