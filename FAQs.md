@@ -33,7 +33,7 @@ Note, you may notice that you are the meeting organiser within the the Google ev
 This is a feature of Outlook trying to prevent against malware programmatically changing things. 
 
 **With Outlook 2003** the options are limited (unless affected users would like to club together to fund purchase of $250 redistributable [Outlook Redemption](http://www.dimastr.com/redemption/download.htm) to be included in this tool :-)
-However, there are some [third party tools](Installation#security) you can install which may help.
+However, there are some [third party tools](Install-Guide#security-alert-suppression) you can install which may help.
 
 **On Outlook 2007 and newer**, you can also choose `Outlook Options > Trust Center > Programmatic Access` and change the setting here to either `Warn...when antivirus is out of date` (preferable) or `Never warn`.
 
