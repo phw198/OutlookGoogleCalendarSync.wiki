@@ -29,5 +29,5 @@ There are several guides out there that have kindly written this up:
 
 ## Security Alert Suppression
 Although there is a bit more [flexibility](FAQs#what-is-this-security-pop-up-i-keep-getting) on the management of security popups in 2007 and later, there are some free third party tools that may help:
-* [Advanced Security for Outlook](https___www.mapilab.com_outlook_security_) - tested on 2003 and works very well **<Recommended>**
-* [ClickYes](http___www.contextmagic.com_express-clickyes_) - untested
+* [Advanced Security for Outlook](https://www.mapilab.com/outlook/security/) - tested on 2003 and works very well **<Recommended>**
+* [ClickYes](http://www.contextmagic.com/express-clickyes) - untested
