@@ -1,1 +1,2 @@
-[Reporting Problems](Reporting-Problems)
+- [FAQs &amp; Known Issues](FAQs)  
+- [Reporting Problems](Reporting-Problems)
