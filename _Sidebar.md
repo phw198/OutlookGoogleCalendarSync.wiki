@@ -1,3 +1,4 @@
 - [Install Guide](Install-Guide)
 - [FAQs &amp; Known Issues](FAQs)  
 - [Reporting Problems](Reporting-Problems)
+- [Uninstall](Uninstall)
