@@ -10,6 +10,8 @@ A lot of work has gone into this project, aiming to cater for many different ver
    * Subscribe to the Issue to receive update notifications.
 1. Reckon it's a brand new Issue? Read on to log it!
 
+:no_entry_sign: Do not post issues about Outlook security pop-ups unless you have [read and understood why it's happening](https://outlookgooglecalendarsync.codeplex.com/wikipage?title=FAQs%20%2f%20Known%20Issues#security) and have something further to add.
+
 ## Submitting an Issue
 Create a [new Issue](../issues/new)? Describe the problem, including:
 1. Version of OGCS
