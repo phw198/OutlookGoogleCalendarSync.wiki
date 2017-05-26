@@ -63,7 +63,9 @@ If that doesn't work, check if you have an "Archive" folder configured in Outloo
 1. `cd c:\windows\Microsoft.NET\Framework\v2.0.50727`
 1. `regasm <path-to-OGCS>\Microsoft.Office.Interop.Outlook.DLL`
 
-**0x80040155 Interface not Registered** - This may happen if you have uninstalled Outlook 2013 and reinstalled an older version, or installed Lync 2013 alongside Outlook 2010. These types of situation [require registry fixes](https://www.fieldstonsoftware.com/support/support_gsyncit_2013.shtml).
+**0x8002801D TYPE_E_LIBNOTREGISTERED** - This may happen if you have uninstalled Outlook 2013 and reinstalled an older version, or installed Lync 2013 alongside Outlook 2010. These types of situation [require registry fixes](https://www.fieldstonsoftware.com/support/support_gsyncit_2013.shtml).
+
+**0x80040155 Interface not Registered** - TBC
 
 Note: For any registry fixes, the CLSID for Outlook is `{0006F03A-0000-0000-C000-000000000046}`
 
