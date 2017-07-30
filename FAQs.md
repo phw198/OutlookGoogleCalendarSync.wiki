@@ -2,13 +2,13 @@
 |:---|
 
 ## Other FAQ Pages
+- [Why am I getting Outlook security pop-ups?](FAQs---Outlook-Security)
 - [OGCS just crashes with a strange error code / COM errors](FAQs---COM-Errors)  
 
 ## FAQs on this Page
 - [What does the "Merge with existing entries" option do?](#what-does-the-merge-with-existing-entries-option-do)
 - [Why am I getting duplicates created?](#why-am-i-getting-duplicates-created)
 - [Why are my meeting attendees getting notified of updates to Events in Google?!](#why-are-my-meeting-attendees-getting-notified-of-updates-to-events-in-google)
-- [What is this security pop-up I keep getting?](#what-is-this-security-pop-up-i-keep-getting)
 - [How do I wipe/reset the configuration?](#how-do-i-wipereset-the-configuration)
 - [Why isn't it finding any Outlook calendar items?](#why-isn't-it-finding-any-Outlook-calendar-items)
 
@@ -33,16 +33,6 @@ Be aware, if you delete an event with attendees through your mobile Calendar app
 
 Note, you may notice that you are the meeting organiser within the the Google event, but you are not the organiser in Outlook. This is a limitation of the Google API - the organiser must be the person who created the event (which is you through OGCS).
 
-### What is this security pop-up I keep getting?
-This is a feature of Outlook trying to prevent against malware programmatically changing things. 
-
-**With Outlook 2003** the options are limited (unless affected users would like to club together to fund purchase of $250 redistributable [Outlook Redemption](http://www.dimastr.com/redemption/download.htm) to be included in this tool :-)
-However, there are some [third party tools](Install-Guide#security-alert-suppression) you can install which may help.
-
-**On Outlook 2007 and newer**, you can also choose `Outlook Options > Trust Center > Programmatic Access` and change the setting here to either `Warn...when antivirus is out of date` (preferable) or `Never warn`.
-
-If these options are disabled, then you need to [start Outlook with administrative privileges](http://www.slipstick.com/developer/change-programmatic-access-options).
-
 ### How do I wipe/reset the configuration?
 If you wish to reset your configuration, so you can start the application as though it's a fresh install:-
 1. Click the Settings tab, and then Application Behaviour
@@ -52,8 +42,14 @@ If you wish to reset your configuration, so you can start the application as tho
 1. Restart OGCS
 
 ### Why isn't it finding any Outlook calendar items?
-This is normally due to being in a non UK or US timezone which may use a less common date-time format. Try experimenting with different date formats under `Settings > Outlook > Regional Date Formats`.
+<a href="https://raw.githubusercontent.com/phw198/OutlookGoogleCalendarSync/master/docs/images/wiki/outlook_date_format.png"><img src="https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/images/wiki/outlook_date_format.png" align="right" width="200px" /></a>  
+
+This is normally due to being in a non UK or US timezone which may use a less common date-time format. Try experimenting with different date formats under `Settings > Outlook > Regional Date Formats` or even [custom date formats](https://msdn.microsoft.com/en-us/library/az4se3k1%28v=vs.90%29.aspx).
+
+Then click the `Test` button to check the expected number of items are now returned.
+
 If that doesn't work, check if you have an "Archive" folder configured in Outlook (this happens when you open a .pst file) - it might be that OGCS is syncing with a calendar folder inside here. If so, temporarily close the archive, configure OGCS against the main account calendar and then reopen the archive.
+
 
 ## Known Issues
 ### Usage Limits Exceeded
