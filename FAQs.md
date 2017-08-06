@@ -14,6 +14,7 @@
 
 Known Issues
 - [Usage Limits Exceeded](#usage-limits-exceeded)
+- [Anti-Virus False Positives](#anti-virus-false-positives)
 - [Old Events Not Observing Daylight Saving](#old-events-not-observing-daylight-saving)
 
 ### What does the "Merge with existing entries" option do?
@@ -62,6 +63,20 @@ Errors [
 Message[Calendar usage limits exceeded.](Calendar-usage-limits-exceeded.) Location[ - ](---)  
 Reason[quotaExceeded](quotaExceeded) Domain[usageLimits](usageLimits)
 ```
+
+### Anti-Virus False Positives
+Some AV software may falsely report OGCS as a virus. This is likely due to OGCS accessing the Outlook address book to determine the email address of meeting attendees, which is required in order to sync them.
+
+This being a spare-time project, there's no way I can submit every release of OGCS to every over-zealous AV vendor - support from the user community in doing so would be greatly appreciated :+1: 
+
+False positive reporting links for some well known AV vendors:-
+* [AVG](https://www.avg.com/submit-sample) - project submitting for whitelisting since v2.5.3
+* [Avast](https://www.avast.com/false-positive-file-form.php)
+* [F-Secure](https://www.f-secure.com/en/web/labs_global/submit-a-sample)
+* [Kapersky](https://virusdesk.kaspersky.com/)
+* [McAfee](https://kc.mcafee.com/corporate/index?page=content&id=KB85567)
+* [Symantec](https://submit.symantec.com/false_positive/)
+
 
 ### Old Events Not Observing Daylight Saving
 As per [Issue 239](https://outlookgooglecalendarsync.codeplex.com/workitem/239), it appears [Outlook may not recalculate the new time properly](https://support.microsoft.com/en-us/kb/931667). In this case, you need to re-open the problematic appointment(s), change the start time, change it back and then save it.
