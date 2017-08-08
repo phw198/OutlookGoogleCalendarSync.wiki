@@ -15,6 +15,7 @@ Your options on this version are limited. However, there are some third party to
 These versions provide more flexibility, with several settings to be chosen from under `Outlook Options > Trust Center Settings > Programmatic Access`:-
 
 * `Warn...when antivirus is out of date` - preferable
+    * Obviously your AV definitions _do_ actually need to be up to date to prevent pop-ups
 * `Never warn`
 
 ![Outlook Security Trust Center](https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/images/wiki/outlook_trust_center.png)
