@@ -15,7 +15,7 @@ Here we've tried to collate some of the common fixes.
 This may happen if you have uninstalled Outlook 2013 and reinstalled an older version, or installed Lync 2013 alongside Outlook 2010. These types of situation [require registry fixes](https://www.fieldstonsoftware.com/support/support_gsyncit_2013.shtml).
 
 ## 0x80029C4A - TYPE__E__CANTLOADLIBRARY
-This is likely due to a recent install of office. Try rebooting. If still no luck, try this [registry fix](http://social.technet.microsoft.com/wiki/contents/articles/18919.c-ppt-to-pdf-unable-to-cast-com-object-of-type-microsoft-office-interop-powerpoint-applicationclass-to-interface-type-microsoft-office-interop-powerpoint-application.aspx).
+This is likely due to a recent install or upgrade/patch of office. Try rebooting. If still no luck, try a repair of Office. Finally, this [registry fix](http://social.technet.microsoft.com/wiki/contents/articles/18919.c-ppt-to-pdf-unable-to-cast-com-object-of-type-microsoft-office-interop-powerpoint-applicationclass-to-interface-type-microsoft-office-interop-powerpoint-application.aspx).
 
 ## 0x80004004 - E-Abort
 This occurs just after the splash screen. Instead of using the installer, try downloading the portable ZIP version and running straight from the extracted folder.
