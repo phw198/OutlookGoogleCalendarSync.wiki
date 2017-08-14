@@ -75,7 +75,7 @@ False positive reporting links for some well known AV vendors:-
 * [F-Secure](https://www.f-secure.com/en/web/labs_global/submit-a-sample)
 * [Kapersky](https://virusdesk.kaspersky.com/)
 * [McAfee](https://kc.mcafee.com/corporate/index?page=content&id=KB85567)
-* [Symantec](https://submit.symantec.com/false_positive/)
+* [Symantec](https://submit.symantec.com/false_positive/) / [Norton](https://support.norton.com/sp/en/uk/home/current/solutions/kb20100222230832EN_EndUserProfile_en_us)
 
 
 ### Old Events Not Observing Daylight Saving
