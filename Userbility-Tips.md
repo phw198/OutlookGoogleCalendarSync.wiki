@@ -1,6 +1,11 @@
 # Hint & Tips from the User Community
 
+## Syncing Multiple Calendars
+Although this is not yet available directly within OGCS, it is still [possible to set this up](https://github.com/phw198/OutlookGoogleCalendarSync/issues/165) by using portable versions of the app, one for each calendar to be synced.
+
 ## Delayed Startup of OGCS
+⚡️ This feature is now built in to OGCS from v2.5.3, but for reference there is also the below manual workaround too.
+
 If starting OGCS on startup of Windows causes problems with Outlooks own startup sequence, the following VBA script calls OGCS *after* Outlook has done its own startup things. 
 
 Copy and paste the code into Outlook's `ThisOutlookSession` VBA module (hit `Alt`+`F11` to open the editor).
