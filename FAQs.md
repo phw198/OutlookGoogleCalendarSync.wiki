@@ -10,7 +10,7 @@
 - [Why am I getting duplicates created?](#why-am-i-getting-duplicates-created)
 - [Why are my meeting attendees getting notified of updates to Events in Google?!](#why-are-my-meeting-attendees-getting-notified-of-updates-to-events-in-google)
 - [How do I wipe/reset the configuration?](#how-do-i-wipereset-the-configuration)
-- [Why isn't it finding any Outlook calendar items?](#why-isn't-it-finding-any-Outlook-calendar-items)
+- [Why isn't it finding any Outlook calendar items?](#why-isnt-it-finding-any-outlook-calendar-items)
 
 Known Issues
 - [Usage Limits Exceeded](#usage-limits-exceeded)
