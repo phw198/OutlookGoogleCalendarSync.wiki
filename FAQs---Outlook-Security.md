@@ -1,5 +1,8 @@
 | [FAQs](FAQs) > Outlook Security |
-|:---|
+|:--- 
+
+:star2: From v2.6.1, if you are still seeing these pop-ups, it will be because you are syncing meeting attendees. If you still wish to sync attendees keep reading, otherwise uncheck the `Attendees` box under `Sync Options` on the `Settings` tab.
+
 ## Why am I getting Outlook security pop-ups?
 <img src="https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/images/wiki/oom_security_popup.png" align="right"/>
 This is a built-in Microsoft feature for Outlook to try and prevent against malware programmatically accessing your Outlook application, address book or contacts.
