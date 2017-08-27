@@ -72,6 +72,7 @@ This being a spare-time project, there's no way I can submit every release of OG
 False positive reporting links for some well known AV vendors:-
 * [AVG](https://www.avg.com/submit-sample) - project submitting for whitelisting since v2.5.3
 * [Avast](https://www.avast.com/false-positive-file-form.php)
+* [Bitdefender](https://www.bitdefender.com/submit/)
 * [F-Secure](https://www.f-secure.com/en/web/labs_global/submit-a-sample)
 * [Kapersky](https://virusdesk.kaspersky.com/)
 * [McAfee](https://kc.mcafee.com/corporate/index?page=content&id=KB85567)
