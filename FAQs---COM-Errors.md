@@ -3,8 +3,16 @@
 
 Unfortunately, these normally signify a problem with your local install of Microsoft Office (not OGCS) and often require some level of re-installation or registry fix. :unamused:
 
-Here we've tried to collate some of the common fixes.
+Here we've tried to collate some of the common fixes. 
 
+### Office Repair
+For starters, it's never a bad idea to perform an Office Repair and see if that improves things:-
+- Open Control Panel and "Uninstall a Program"
+- Select the "Microsoft Office" program and click "Change"
+- Select "Quick Repair" and click "Repair"
+- Start OGCS
+
+### Notes
 :information_source: For any registry fixes, the CLSID for Outlook is `{0006F03A-0000-0000-C000-000000000046}`
 
 :spiral_notepad: If there is no solution below for your particular error code, or the solution provided doesn't work, please 
@@ -36,7 +44,20 @@ Class not registered. Assuming you do actually have Outlook installed on the mac
 1. `regasm <path-to-OGCS>\Microsoft.Office.Interop.Outlook.DLL`
 
 ## 0x80040155 - Interface not Registered
-[Under investigation](https://github.com/phw198/OutlookGoogleCalendarSync/issues/220).
+This can be a particularly nasty problem. Follow through the steps:
+1. http://synqit.com/0x80040155-error-howto
+1. Step 1 at https://www.fieldstonsoftware.com/support/support_gsyncit_8002801D.shtml
+1. In the previous steps, make sure that the registry key value ending with `MSOUTL.OLB` is pointing to a valid file location.
+1. We now need to make sure that file is properly registered.
+    1. Download [regtlibv12.exe](https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/regtlibv12.exe) to your computer
+    1. Go the Windows Start Menu and type `cmd`.
+    1. In the search results, **right-click** `cmd.exe` and select `Run as Administrator...`
+    1. Change directory to where you downloaded `reglibv12.exe`, eg: `cd %USERPROFILE%\Downloads`
+    1. Execute the following command, where `<msoutl.olb file>` is the value taken from step #3:  
+`reglibv12.exe "<msoutl.olb file>"`.  
+For example:  
+`reglibv12.exe "C:\Program Files\Microsoft Office\root\Office16\MSOUTL.OLB"`
+1. Run OGCS.
 
 ## 0x800401F3 - CO_E_CLASSSTRING
 > Invalid class string
