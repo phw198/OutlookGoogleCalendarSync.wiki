@@ -9,6 +9,7 @@
 - [What does the "Merge with existing entries" option do?](#what-does-the-merge-with-existing-entries-option-do)
 - [Why am I getting duplicates created?](#why-am-i-getting-duplicates-created)
 - [Why are my meeting attendees getting notified of updates to Events in Google?!](#why-are-my-meeting-attendees-getting-notified-of-updates-to-events-in-google)
+- [Why am I the meeting organiser for all events?](#why-am-i-the-meeting-organiser-for-all-events)
 - [How do I wipe/reset the configuration?](#how-do-i-wipereset-the-configuration)
 - [Why isn't it finding any Outlook calendar items?](#why-isnt-it-finding-any-outlook-calendar-items)
 
@@ -28,11 +29,16 @@ If you have `Merge with existing entries` checked, then only items that you have
 ### Why are my meeting attendees getting notified of updates to Events in Google?!
 Unfortunately, this is nothing OGCS is doing, but several reports of it have been made. It would appear from several similar postings on Google's forums ([here](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=0ahUKEwihqoj_-LbKAhUF7HIKHV35CxoQFggzMAI&url=https%3A%2F%2Fproductforums.google.com%2Fforum%2F%23!msg%2Fcalendar%2F6ACPsXS-THY%2FgWIMNbSfWrAJ&usg=AFQjCNFMiyAjsabDJnRw9goP7Hvv6An2xg&sig2=quHjK_CYSAuEV-rdd-cxFw) and [here](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwihqoj_-LbKAhUF7HIKHV35CxoQFgggMAA&url=http%3A%2F%2Fproductforums.google.com%2Fd%2Ftopic%2Fcalendar%2F6ACPsXS-THY&usg=AFQjCNGK2O1Bm8KrgQStnKPxmx8lQSAduQ&sig2=YzdE8mE8X0Njhopx8rq2Rg)), that this was an issue that plagued it's own original calendar sync tool...but was never resolved.
 
-It's not clear why it only affects some people's accounts, but **as a workaround you can turn off synchronisation of attendees** in the settings of OGCS.
+In response to this, from v2.6.2, by default OGCS will append ".ogcs" to the email address of the meeting attendees. By "cloaking" the real email address in this way, if Google _does_ attempt to send out unsolicited email, it will be undeliverable. 
 
-Be aware, if you delete an event with attendees through your mobile Calendar app, this will also automatically notify the attendees! This is not something OGCS has control over.
+Of course, you could also completely turn off synchronisation of attendees in the settings of OGCS.
 
-Note, you may notice that you are the meeting organiser within the the Google event, but you are not the organiser in Outlook. This is a limitation of the Google API - the organiser must be the person who created the event (which is you through OGCS).
+:pushpin: If you were syncing attendees prior to v2.6.2 and wish to now cloak them, it is recommended to force this change for _all_ you events but pressing the `Shift` key whilst clicking the `Sync` button.
+
+:warning: If you delete an event with uncloaked attendees through your mobile Calendar app, this will also automatically notify the attendees! This is not something OGCS has control over.
+
+### Why am I the meeting organiser for all events?
+Even though you may not be the organiser in source calendar, you will find you _are_ the meeting organiser in the target calendar. This is a limitation of the Google API - the organiser must be the person who created the event (which is you through OGCS).
 
 ### How do I wipe/reset the configuration?
 If you wish to reset your configuration, so you can start the application as though it's a fresh install:-
@@ -51,6 +57,7 @@ Then click the `Test` button to check the expected number of items are now retur
 
 If that doesn't work, check if you have an "Archive" folder configured in Outlook (this happens when you open a .pst file) - it might be that OGCS is syncing with a calendar folder inside here. If so, temporarily close the archive, configure OGCS against the main account calendar and then reopen the archive.
 
+If the Test is returning items but the Sync is not, check the Outlook category filter to make sure you aren't inadvertently filtering everything out!
 
 ## Known Issues
 ### Usage Limits Exceeded
