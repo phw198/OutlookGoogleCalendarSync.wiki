@@ -52,11 +52,11 @@ This can be a particularly nasty problem. Follow through the steps:
     1. Download [regtlibv12.exe](https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/regtlibv12.exe) to your computer
     1. Go the Windows Start Menu and type `cmd`.
     1. In the search results, **right-click** `cmd.exe` and select `Run as Administrator...`
-    1. Change directory to where you downloaded `reglibv12.exe`, eg: `cd %USERPROFILE%\Downloads`
+    1. Change directory to where you downloaded `regtlibv12.exe`, eg: `cd %USERPROFILE%\Downloads`
     1. Execute the following command, where `<msoutl.olb file>` is the value taken from step #3:  
-`reglibv12.exe "<msoutl.olb file>"`.  
+`regtlibv12.exe "<msoutl.olb file>"`.  
 For example:  
-`reglibv12.exe "C:\Program Files\Microsoft Office\root\Office16\MSOUTL.OLB"`
+`regtlibv12.exe "C:\Program Files\Microsoft Office\root\Office16\MSOUTL.OLB"`
 1. Run OGCS.
 
 ## 0x800401F3 - CO_E_CLASSSTRING
