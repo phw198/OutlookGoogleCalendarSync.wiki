@@ -3,6 +3,15 @@
 ## Syncing Multiple Calendars
 Although this is not yet available directly within OGCS, it is still [possible to set this up](https://github.com/phw198/OutlookGoogleCalendarSync/issues/165) by using portable versions of the app, one for each calendar to be synced.
 
+## Fixing a Stubborn Calendar Sync with Full Sync
+If you encounter a calendar item that is always flagged for deletion but shouldn't be, it may be possible to resolve this by forcing a full synchronisation.
+
+The following example is for a problematic Google item:
+1. If you have two-way sync configuration, once you're sure Google has no further changes that need syncing to Outlook, set OGCS to one-way sync: Outlook to Google.
+1. Force a full sync by pressing and holding the `Shift` key while clicking the `Sync` button
+1. Set OGCS back to two-way sync, if necessary
+1. Perform a normal (differential) sync by just clicking `Sync` and confirm if the problem has been resolved
+
 ## Delayed Startup of OGCS
 ⚡️ This feature is now built in to OGCS from v2.5.3, but for reference there is also the below manual workaround too.
 
