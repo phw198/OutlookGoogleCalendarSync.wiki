@@ -6,20 +6,32 @@
 - [OGCS just crashes with a strange error code / COM errors](FAQs---COM-Errors)  
 
 ## FAQs on this Page
+- [Why isn't it finding any Outlook calendar items?](#why-isnt-it-finding-any-outlook-calendar-items)
 - [What does the "Merge with existing entries" option do?](#what-does-the-merge-with-existing-entries-option-do)
 - [Why am I getting duplicates created?](#why-am-i-getting-duplicates-created)
 - [Why are my meeting attendees getting notified of updates to Events in Google?!](#why-are-my-meeting-attendees-getting-notified-of-updates-to-events-in-google)
 - [Why am I the meeting organiser for all events?](#why-am-i-the-meeting-organiser-for-all-events)
 - [How do I wipe/reset the configuration?](#how-do-i-wipereset-the-configuration)
-- [Why isn't it finding any Outlook calendar items?](#why-isnt-it-finding-any-outlook-calendar-items)
 
 Known Issues
 - [Usage Limits Exceeded](#usage-limits-exceeded)
 - [Anti-Virus False Positives](#anti-virus-false-positives)
 - [Old Events Not Observing Daylight Saving](#old-events-not-observing-daylight-saving)
 
+### Why isn't it finding any Outlook calendar items?
+<a href="https://raw.githubusercontent.com/phw198/OutlookGoogleCalendarSync/master/docs/images/wiki/outlook_date_format.png"><img src="https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/images/wiki/outlook_date_format.png" align="right" width="200px" /></a>  
+
+This is normally due to being in a non UK or US timezone which may use a less common date-time format. Try experimenting with different date formats under `Settings > Outlook > Regional Date Formats` or even [custom date formats](https://msdn.microsoft.com/en-us/library/az4se3k1%28v=vs.90%29.aspx) such as `dd-MMM-yyyy HH:mm`. 
+
+:memo: Normally including seconds and/or `AM`/`PM` make things worse, but worth experimenting with everything!
+
+Then click the `Test` button to check the expected number of items are now returned. If the test is returning items but the sync is not, check the Outlook category filter to make sure you aren't inadvertently filtering everything out!
+
+If it _still_ doesn't work, check if you have an "Archive" folder configured in Outlook (this happens when you open a .pst file) - it might be that OGCS is syncing with a calendar folder inside here. If so, temporarily close the archive, configure OGCS against the main account calendar and then reopen the archive.
+
 ### What does the "Merge with existing entries" option do?
 This will preserve calendar events that were not created by this tool, or are not related to the content you are syncing, you can select this option to stop the tool deleting them.  
+
 However, it's recommended to sync to a dedicated calendar (contains no other items) if at all possible.
 
 ### Why am I getting duplicates created?
@@ -47,17 +59,6 @@ If you wish to reset your configuration, so you can start the application as tho
 1. Close OGCS
 1. In the Windows Explorer window, select the `settings.xml` file and delete or rename it.
 1. Restart OGCS
-
-### Why isn't it finding any Outlook calendar items?
-<a href="https://raw.githubusercontent.com/phw198/OutlookGoogleCalendarSync/master/docs/images/wiki/outlook_date_format.png"><img src="https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/images/wiki/outlook_date_format.png" align="right" width="200px" /></a>  
-
-This is normally due to being in a non UK or US timezone which may use a less common date-time format. Try experimenting with different date formats under `Settings > Outlook > Regional Date Formats` or even [custom date formats](https://msdn.microsoft.com/en-us/library/az4se3k1%28v=vs.90%29.aspx).
-
-Then click the `Test` button to check the expected number of items are now returned.
-
-If that doesn't work, check if you have an "Archive" folder configured in Outlook (this happens when you open a .pst file) - it might be that OGCS is syncing with a calendar folder inside here. If so, temporarily close the archive, configure OGCS against the main account calendar and then reopen the archive.
-
-If the Test is returning items but the Sync is not, check the Outlook category filter to make sure you aren't inadvertently filtering everything out!
 
 ## Known Issues
 ### Usage Limits Exceeded
