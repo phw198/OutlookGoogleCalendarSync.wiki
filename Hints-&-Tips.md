@@ -1,5 +1,3 @@
-# Hint & Tips from the User Community
-
 ## Syncing Multiple Calendars
 Although this is not yet available directly within OGCS, it is still [possible to set this up](https://github.com/phw198/OutlookGoogleCalendarSync/issues/165) by using portable versions of the app, one for each calendar to be synced.
 
@@ -37,3 +35,4 @@ Private Sub Application_Startup()
   On Error Resume Next
   RetVal = ShellExecute(0, "open", "P:\Apps\OutlookGoogleCalendarSync\OutlookGoogleCalendarSync.exe", " ", "P:\Apps\OutlookGoogleCalendarSync", 3)
 End Sub
+```
