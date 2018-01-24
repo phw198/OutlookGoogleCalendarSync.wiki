@@ -11,7 +11,7 @@ The following example is for a problematic Google item:
 1. Perform a normal (differential) sync by just clicking `Sync` and confirm if the problem has been resolved
 
 ## Delayed Startup of OGCS
-⚡️ This feature is now built in to OGCS from v2.5.3, but for reference there is also the below manual workaround too.
+:zap: This feature is now built in to OGCS from v2.5.3, but for reference there is also the below manual workaround too.
 
 If starting OGCS on startup of Windows causes problems with Outlooks own startup sequence, the following VBA script calls OGCS *after* Outlook has done its own startup things. 
 
