@@ -2,7 +2,7 @@
 
 :information_source: [FAQs &amp; Known Issues](FAQs)  
 
-:bulb: [Hints & Tips](Userbility-Tips)  
+:bulb: [Hints &amp; Tips](Hints-&-Tips)  
 
 :beetle: [Reporting Problems](Reporting-Problems)  
 
