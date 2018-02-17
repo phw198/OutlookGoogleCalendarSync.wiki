@@ -16,6 +16,7 @@
 Known Issues
 - [Usage Limits Exceeded](#usage-limits-exceeded)
 - [Anti-Virus False Positives](#anti-virus-false-positives)
+- [Windows Defender SmartScreen Protected Your PC](#windows-defender-smartscreen-protected-your-pc)
 - [Old Events Not Observing Daylight Saving](#old-events-not-observing-daylight-saving)
 
 ### Why isn't it finding any Outlook calendar items?
@@ -86,6 +87,19 @@ False positive reporting links for some well known AV vendors:-
 * [McAfee](https://kc.mcafee.com/corporate/index?page=content&id=KB85567)
 * [Symantec](https://submit.symantec.com/false_positive/) / [Norton](https://support.norton.com/sp/en/uk/home/current/solutions/kb20100222230832EN_EndUserProfile_en_us)
 
+### Windows Defender SmartScreen Protected Your PC
+
+This is normally the Windows 10 Edge browser marking files that are downloaded from the internet (especially executable files) as blocked by default. To unblock your OGCS download:
+1. For `Setup.exe` right-click the file and select `Properties`
+1. In the bottom right hand corner, click the `Unblock` button.
+1. Execute `Setup.exe`
+
+If you are wanting to use the portable zip release, either double-click the `Windows Defender SmartScreen Unblock.ps1` file or follow these steps manually:
+1. `Winkey+R` and type `powershell`
+1. Change directory to the extracted files
+`cd C:\my\extracted\files\directory`
+1. `Get-ChildItem | Unblock-File`
+1. Now run OGCS by double clicking the executable.
 
 ### Old Events Not Observing Daylight Saving
 As per [Issue 239](https://outlookgooglecalendarsync.codeplex.com/workitem/239), it appears [Outlook may not recalculate the new time properly](https://support.microsoft.com/en-us/kb/931667). In this case, you need to re-open the problematic appointment(s), change the start time, change it back and then save it.
