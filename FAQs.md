@@ -88,6 +88,7 @@ False positive reporting links for some well known AV vendors:-
 * [Symantec](https://submit.symantec.com/false_positive/) / [Norton](https://support.norton.com/sp/en/uk/home/current/solutions/kb20100222230832EN_EndUserProfile_en_us)
 
 ### Windows Defender SmartScreen Protected Your PC
+![](https://user-images.githubusercontent.com/36067896/35723935-50ae0db0-07fc-11e8-9b61-4cde3e0b784e.png)
 
 This is normally the Windows 10 Edge browser marking files that are downloaded from the internet (especially executable files) as blocked by default. To unblock your OGCS download:
 1. For `Setup.exe` right-click the file and select `Properties`
