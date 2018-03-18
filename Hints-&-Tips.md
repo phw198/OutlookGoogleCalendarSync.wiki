@@ -1,5 +1,7 @@
 ## Syncing Multiple Calendars
-Although this is not yet available directly within OGCS, it is still [possible to set this up](https://github.com/phw198/OutlookGoogleCalendarSync/issues/165) by using portable versions of the app, one for each calendar to be synced.
+Although this is not yet available directly within OGCS, it is still [possible to set this up](https://github.com/phw198/OutlookGoogleCalendarSync/issues/165) by running multiple instances of OGCS at the same time, one for each calendar to be synced.
+
+From v2.7.2, OGCS can be run with additional parameters to specify different settings and logfiles for each instance.
 
 ## Fixing a Stubborn Calendar Sync with Full Sync
 If you encounter a calendar item that is always flagged for deletion but shouldn't be, it may be possible to resolve this by forcing a full synchronisation.
