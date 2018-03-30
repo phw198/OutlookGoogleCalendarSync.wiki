@@ -35,7 +35,7 @@ As per [Issue 160](https://outlookgooglecalendarsync.codeplex.com/workitem/160):
 If you are in a corporate Exchange environment and have recently changed your network Active Directory account password, check that you have also updated the cached password for your Exchange account in Outlook.
 
 ## 0x8002801D - TYPE_E_LIBNOTREGISTERED
-This may happen if you have uninstalled Outlook 2013 and reinstalled an older version, or installed Lync 2013 alongside Outlook 2010. These types of situation [require registry fixes](https://www.fieldstonsoftware.com/support/support_gsyncit_2013.shtml). One user reported needing to delete the registry keys and reinstall Office.
+This may happen if you have uninstalled Outlook 2013 and reinstalled an older version, or installed Lync 2013 alongside Outlook 2010. These types of situation [require registry fixes](#registry-fixes). One user reported needing to delete the registry keys and reinstall Office.
 
 ## 0x80029C4A - TYPE__E__CANTLOADLIBRARY
 This is likely due to a recent install or upgrade/patch of office. Try rebooting. If still no luck, try a repair of Office. Finally, this [registry fix](http://social.technet.microsoft.com/wiki/contents/articles/18919.c-ppt-to-pdf-unable-to-cast-com-object-of-type-microsoft-office-interop-powerpoint-applicationclass-to-interface-type-microsoft-office-interop-powerpoint-application.aspx).
@@ -47,10 +47,55 @@ Class not registered. Assuming you do actually have Outlook installed on the mac
 1. `regasm <path-to-OGCS>\Microsoft.Office.Interop.Outlook.DLL`
 
 ## 0x80040155 - Interface not Registered
-This can be a particularly nasty problem. Follow through the steps:
-1. http://synqit.com/0x80040155-error-howto
-1. Step 1 at https://www.fieldstonsoftware.com/support/support_gsyncit_8002801D.shtml
-1. In the previous steps, make sure that the registry key value ending with `MSOUTL.OLB` is pointing to a valid file location.
+This can be a particularly nasty problem. Follow through the steps:  
+**Register Ole32.dll**  
+Make sure part of Microsoft Office (the `Ole32.dll` file that is located in the `%windir%\System32` folder) is registered correctly in the Windows registry:
+1. Click `Start`, and then type `Command Prompt`, in appeared list, right-click `Command Prompt` and select `Run as Administrator`
+1. In Command Prompt window type the following command and press Enter
+   * For 32 bit Windows: `regsvr32.exe %windir%\System32\Ole32.dll`
+   * For 64 bit Windows: `%systemroot%\SysWoW64\regsvr32.exe %windir%\SysWoW64\Ole32.dll`
+1. In the `RegSvr32` dialog box, click `OK`.
+
+Then [fix the interface](#fix-the-interface)
+
+## 0x800401F3 - CO_E_CLASSSTRING
+> Invalid class string
+
+This is usually seen in combination with [0x80004002](#0x80004002---e_nointerface), so apply the same solution.
+
+# Registry Fixes
+Step through the following sections.  
+:floppy_disk: It is always wise to [backup your Windows registry](https://support.microsoft.com/en-gb/help/322756/how-to-back-up-and-restore-the-registry-in-windows) before making any manual changes.
+
+### Outlook Version Numbers
+Use this table as a reference as guided in the following sections.  
+
+|Outlook|Version|
+|:---|:---:|
+|Outlook 2003|9.2|
+|Outlook 2007|9.3|
+|Outlook 2010|9.4|
+|Outlook 2013|9.5|
+|Outlook 2016|9.6|
+
+## 1. Fix the Interface
+1. Access the Windows Registry Editor via `Start` > `Run` > Type `Cmd` and `Enter` > Type `RegEdt32` and `Enter`.
+1. Navigate to each of the keys that exist (depends on if using the 32 or 64 bit version of Outlook/Windows):
+   * `HKEY_CLASSES_ROOT\Interface\{00063001-0000-0000-C000-000000000046}\TypeLib`
+   * `HKEY_LOCAL_MACHINE\SOFTWARE\Classes\WOW6432Node\Interface\{00063001-0000-0000-C000-000000000046}\TypeLib`
+   * `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Classes\Interface\{00063001-0000-0000-C000-000000000046}\TypeLib`
+1. Find a `(Default)` entry with the value `{00062FFF-0000-0000-C000-000000000046}`
+1. Compare and correct the `Version` value against the [Outlook version numbers](#outlook-version-numbers) table.
+
+## 2. Fix the TypeLib
+1. Navigate to `HKEY_CLASSES_ROOT\TypeLib\{00062FFF-0000-0000-C000-000000000046}`
+1. Delete the version keys (e.g. `9.5`) for any version of Outlook that is **not installed** on your system, based on the [version table provided](#Outlook-Version-Numbers). 
+   * For example, if you are not using Outlook 2013 then remove the `9.5` entry. If you are not using Outlook 2010 then remove the the `9.4` entry. 
+   * **DO NOT DELETE** the entry for the version that was specified in the last step of the previous [fix the interface](fix-the-interface) section.
+
+## 3. Ensure `MSOUTL.LIB` is Registered
+
+1. In the previous steps, make sure that the registry key value ending with `MSOUTL.OLB` is pointing to a valid file location. The key location should be something like `HKEY_CLASSES_ROOT\TypeLib\{00062FFF-0000-0000-C000-000000000046}\9.6\0\Win64`
 1. We now need to make sure that file is properly registered.
     1. Download [regtlibv12.exe](https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/regtlibv12.exe) to your computer
     1. Go the Windows Start Menu and type `cmd`.
@@ -61,8 +106,3 @@ This can be a particularly nasty problem. Follow through the steps:
 For example:  
 `regtlibv12.exe "C:\Program Files\Microsoft Office\root\Office16\MSOUTL.OLB"`
 1. Run OGCS.
-
-## 0x800401F3 - CO_E_CLASSSTRING
-> Invalid class string
-
-This is usually seen in combination with [0x80004002](#0x80004002---e_nointerface), so apply the same solution.
