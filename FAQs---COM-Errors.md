@@ -89,9 +89,9 @@ Use this table as a reference as guided in the following sections.
 
 ## 2. Fix the TypeLib
 1. Navigate to `HKEY_CLASSES_ROOT\TypeLib\{00062FFF-0000-0000-C000-000000000046}`
-1. Delete the version keys (e.g. `9.5`) for any version of Outlook that is **not installed** on your system, based on the [version table provided](#Outlook-Version-Numbers). 
+1. Delete the version keys (e.g. `9.5`) for any version of Outlook that is **not installed** on your system, based on the [version table provided](#outlook-version-numbers). 
    * For example, if you are not using Outlook 2013 then remove the `9.5` entry. If you are not using Outlook 2010 then remove the the `9.4` entry. 
-   * **DO NOT DELETE** the entry for the version that was specified in the last step of the previous [fix the interface](fix-the-interface) section.
+   * **DO NOT DELETE** the entry for the version that was specified in the last step of the previous [fix the interface](#fix-the-interface) section.
 
 ## 3. Ensure `MSOUTL.LIB` is Registered
 
