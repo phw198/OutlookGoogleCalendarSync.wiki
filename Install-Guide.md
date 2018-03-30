@@ -26,6 +26,7 @@ There are two options for installing this synchronisation tool:-
 There are several guides out there that have kindly written this up:
 * [How To Geek](http://www.howtogeek.com/225489/how-to-sync-your-google-calendar-with-outlook)
 * [WikiHow](http://www.wikihow.com/Sync-Google-Calendar-with-Outlook#Syncing_Between_Outlook_and_Google_sub)
+* [Aranzulla](https://www.aranzulla.it/come-sincronizzare-google-calendar-con-outlook-927638.html) (Italian)
 
 ## Security Alert Suppression
 Getting plagued by the Outlook security pop-up? Check your [Outlook security settings](FAQs---Outlook-Security).
