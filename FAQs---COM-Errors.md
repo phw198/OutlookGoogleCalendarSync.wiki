@@ -56,7 +56,7 @@ Make sure part of Microsoft Office (the `Ole32.dll` file that is located in the 
    * For 64 bit Windows: `%systemroot%\SysWoW64\regsvr32.exe %windir%\SysWoW64\Ole32.dll`
 1. In the `RegSvr32` dialog box, click `OK`.
 
-Then [fix the interface](#fix-the-interface)
+Then [fix the interface](#1-fix-the-interface)
 
 ## 0x800401F3 - CO_E_CLASSSTRING
 > Invalid class string
@@ -91,11 +91,11 @@ Use this table as a reference as guided in the following sections.
 1. Navigate to `HKEY_CLASSES_ROOT\TypeLib\{00062FFF-0000-0000-C000-000000000046}`
 1. Delete the version keys (e.g. `9.5`) for any version of Outlook that is **not installed** on your system, based on the [version table provided](#outlook-version-numbers). 
    * For example, if you are not using Outlook 2013 then remove the `9.5` entry. If you are not using Outlook 2010 then remove the the `9.4` entry. 
-   * **DO NOT DELETE** the entry for the version that was specified in the last step of the previous [fix the interface](#fix-the-interface) section.
+   * **DO NOT DELETE** the entry for the version that was specified in the last step of the previous [fix the interface](#1.fix-the-interface) section.
 
 ## 3. Ensure `MSOUTL.LIB` is Registered
 
-1. In the previous steps, make sure that the registry key value ending with `MSOUTL.OLB` is pointing to a valid file location. The key location should be something like `HKEY_CLASSES_ROOT\TypeLib\{00062FFF-0000-0000-C000-000000000046}\9.6\0\Win64`
+1. In the previous [fix the typelib](#2-fix-the-typelib) section, make sure that the registry key value ending with `MSOUTL.OLB` is pointing to a valid file location. The key location should be something like `HKEY_CLASSES_ROOT\TypeLib\{00062FFF-0000-0000-C000-000000000046}\9.6\0\Win64`
 1. We now need to make sure that file is properly registered.
     1. Download [regtlibv12.exe](https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/regtlibv12.exe) to your computer
     1. Go the Windows Start Menu and type `cmd`.
