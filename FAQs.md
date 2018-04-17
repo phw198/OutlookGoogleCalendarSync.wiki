@@ -74,12 +74,16 @@ Reason[quotaExceeded](quotaExceeded) Domain[usageLimits](usageLimits)
 ```
 
 ### Anti-Virus False Positives
+<div align="center">:star2: <b>As of v2.7.3 OGCS executable files are now code-signed which, over time,<br/>
+will help anti-virus software to trust it and thus render the following information obsolete</b> :star2: </div>
+<br/>
+
 Some AV software may falsely report OGCS as a virus. This is likely due to OGCS accessing the Outlook address book to determine the email address of meeting attendees, which is required in order to sync them.
 
 This being a spare-time project, there's no way I can submit every release of OGCS to every over-zealous AV vendor - support from the user community in doing so would be greatly appreciated :+1: 
 
 False positive reporting links for some well known AV vendors:-
-* [AVG](https://www.avg.com/submit-sample) - project submitting for whitelisting since v2.5.3
+* [AVG](https://www.avg.com/submit-sample)
 * [Avast](https://www.avast.com/false-positive-file-form.php)
 * [Bitdefender](https://www.bitdefender.com/submit/)
 * [F-Secure](https://www.f-secure.com/en/web/labs_global/submit-a-sample)
@@ -87,7 +91,7 @@ False positive reporting links for some well known AV vendors:-
 * [McAfee](https://kc.mcafee.com/corporate/index?page=content&id=KB85567)
 * [Symantec](https://submit.symantec.com/false_positive/) / [Norton](https://support.norton.com/sp/en/uk/home/current/solutions/kb20100222230832EN_EndUserProfile_en_us)
 
-### Windows Defender SmartScreen Protected Your PC
+#### Windows Defender SmartScreen Protected Your PC
 ![](https://user-images.githubusercontent.com/36067896/35723935-50ae0db0-07fc-11e8-9b61-4cde3e0b784e.png)
 
 This is normally the Windows 10 Edge browser marking files that are downloaded from the internet (especially executable files) as blocked by default. To unblock your OGCS download:
