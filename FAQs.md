@@ -7,6 +7,7 @@
 
 ## FAQs on this Page
 - [Why isn't it finding any Outlook calendar items?](#why-isnt-it-finding-any-outlook-calendar-items)
+- [Why can't I sync more than 1 year past or future?](#why-cant-i-sync-more-than-1-year-past-or-future)
 - [What does the "Merge with existing entries" option do?](#what-does-the-merge-with-existing-entries-option-do)
 - [Why am I getting duplicates created?](#why-am-i-getting-duplicates-created)
 - [Why are my meeting attendees getting notified of updates to Events in Google?!](#why-are-my-meeting-attendees-getting-notified-of-updates-to-events-in-google)
@@ -30,6 +31,13 @@ Then click the `Test` button to check the expected number of items are now retur
 
 If it _still_ doesn't work, check if you have an "Archive" folder configured in Outlook (this happens when you open a .pst file) - it might be that OGCS is syncing with a calendar folder inside here. If so, temporarily close the archive, configure OGCS against the main account calendar and then reopen the archive.
 
+### Why can't I sync more than 1 year past or future?
+This is often a misunderstanding of what OGCS will sync. If there are recurring appointments that _span_ the date range being synced, then the _whole_ recurring series will be synced. So, for example, a series that started 20 years ago and has no end date would still be synced. The only caveats are that:  
+1. if the recurring series has an exception that falls outside of the synced date range, these will not be included; and  
+1. if the recurring series repeats annually, then the _month_ it occurs must fall within the synced date range
+
+If you are looking to sync years and years of calendar, then more likely a one off manual [export](https://support.google.com/calendar/answer/37111?hl=en-GB) to `.ics` and [import](https://calendar.google.com/calendar/r/settings/export) is what you're after.
+
 ### What does the "Merge with existing entries" option do?
 This will preserve calendar events that were not created by this tool, or are not related to the content you are syncing, you can select this option to stop the tool deleting them.  
 
@@ -46,7 +54,7 @@ In response to this, from v2.6.2, by default OGCS will append ".ogcs" to the ema
 
 Of course, you could also completely turn off synchronisation of attendees in the settings of OGCS.
 
-:pushpin: If you were syncing attendees prior to v2.6.2 and wish to now cloak them, it is recommended to force this change for _all_ you events but pressing the `Shift` key whilst clicking the `Sync` button.
+:pushpin: If you were syncing attendees prior to v2.6.2 and wish to now cloak them, it is recommended to force this change for _all_ you events by pressing the `Shift` key whilst clicking the `Sync` button.
 
 :warning: If you delete an event with uncloaked attendees through your mobile Calendar app, this will also automatically notify the attendees! This is not something OGCS has control over.
 
