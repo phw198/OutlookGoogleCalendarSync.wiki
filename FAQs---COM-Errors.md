@@ -19,6 +19,18 @@ For starters, it's never a bad idea to perform an Office Repair and see if that 
 1. [raise an issue](https://github.com/phw198/OutlookGoogleCalendarSync/issues/new) and 
 1. [attach your `OGcalsync.log` file](Reporting-Problems#locating-your-ogcalsynclog-file).
 
+# Error Codes
+[0x80004002 - E_NOINTERFACE](#0x80004002---e_nointerface)  
+[0x80004004 - E-Abort](#0x80004004---e-abort)  
+[0x80004023](#0x80004023)  
+[0x80010100 - RPC_E_SYS_CALL_FAILED](#0x80010100---rpc_e_sys_call_failed)  
+[0x8002801D - TYPE_E_LIBNOTREGISTERED](#0x8002801d---type_e_libnotregistered)  
+[0x80029C4A - TYPE__E__CANTLOADLIBRARY](#0x80029c4a---type__e__cantloadlibrary)  
+[0x80040154 - REGDB_E_CLASSNOTREG](#0x80040154---regdb_e_classnotreg)  
+[0x80040155 - Interface not Registered](#0x80040155---interface-not-registered)  
+[0x800401F3 - CO_E_CLASSSTRING](#0x800401f3---co_e_classstring)  
+[0x84120009](#0x84120009)
+
 ## 0x80004002 - E_NOINTERFACE 
 > No such interface supported
 
@@ -38,7 +50,7 @@ If you are in a corporate Exchange environment and have recently changed your ne
 This may happen if you have uninstalled Outlook 2013 and reinstalled an older version, or installed Lync 2013 alongside Outlook 2010. These types of situation [require registry fixes](#registry-fixes). One user reported needing to delete the registry keys and reinstall Office.
 
 ## 0x80029C4A - TYPE__E__CANTLOADLIBRARY
-This is likely due to a recent install or upgrade/patch of office. Try rebooting. If still no luck, try a repair of Office. Finally, this [registry fix](http://social.technet.microsoft.com/wiki/contents/articles/18919.c-ppt-to-pdf-unable-to-cast-com-object-of-type-microsoft-office-interop-powerpoint-applicationclass-to-interface-type-microsoft-office-interop-powerpoint-application.aspx).
+This is likely due to a recent install or upgrade/patch of office. Try rebooting. If still no luck, try a repair of Office. Finally, try each step in the [registry fixes](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/FAQs---COM-Errors#registry-fixes) section below ~~this [registry fix](http://social.technet.microsoft.com/wiki/contents/articles/18919.c-ppt-to-pdf-unable-to-cast-com-object-of-type-microsoft-office-interop-powerpoint-applicationclass-to-interface-type-microsoft-office-interop-powerpoint-application.aspx)~~.
 
 ## 0x80040154 - REGDB_E_CLASSNOTREG
 Class not registered. Assuming you do actually have Outlook installed on the machine you are running OGCS from(!), then it would seem Outlook is not registered properly. 
@@ -62,6 +74,11 @@ Then [fix the interface](#1-fix-the-interface)
 > Invalid class string
 
 This is usually seen in combination with [0x80004002](#0x80004002---e_nointerface), so apply the same solution.
+
+## 0x84120009
+> Cannot complete the operation. You are not connected.
+
+This was reported to be fixed in [Issue #514](https://github.com/phw198/OutlookGoogleCalendarSync/issues/514) with a reinstall of Outlook.
 
 # Registry Fixes
 Step through the following sections.  
