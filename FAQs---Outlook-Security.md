@@ -1,7 +1,9 @@
 | [FAQs](FAQs) > Outlook Security |
 |:--- 
 
-:star2: From v2.6.1, if you are still seeing these pop-ups, it will be because you are syncing meeting attendees. If you still wish to sync attendees keep reading, otherwise uncheck the `Attendees` box under `Sync Options` on the `Settings` tab.
+:star2: Syncing attendees may make these pop-ups occur more often. If you don't need them synced, uncheck the `Attendees` box under `Sync Options` on the `Settings` tab.  
+  
+:star2: If you have OGCS set to start on system startup, and have already followed the configuration advice below, try adding a delay (eg. 300 seconds) - it seems it can take a while for Outlook to work out if it has the latest virus definitions or not.
 
 ## Why am I getting Outlook security pop-ups?
 <img src="https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/images/wiki/oom_security_popup.png" align="right"/>
