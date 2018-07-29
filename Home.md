@@ -1,9 +1,11 @@
 ## Welcome to the OutlookGoogleCalendarSync wiki!
 1. [Installation](Install-Guide)
-   1. How To Guides
+   1. How To Guides (some of these are for rather old versions of OGCS)
       - [HowToGeek](http://www.howtogeek.com/225489/how-to-sync-your-google-calendar-with-outlook)
       - [WikiHow](http://www.wikihow.com/Sync-Google-Calendar-with-Outlook#Syncing_Between_Outlook_and_Google_sub)
       - [AbleBits](https://www.ablebits.com/office-addins-blog/2013/11/20/sync-google-calendar-with-outlook/#sync-google-outlook-tools)
+      - [Aranzulla](https://www.aranzulla.it/come-sincronizzare-google-calendar-con-outlook-927638.html) - Italian :it: 
+      - [PortalMasTips](https://www.portalmastips.com/sincronizar-calendario-de-google-en-outlook/) - Spanish :es: 
 1. [FAQs / Known Issues](FAQs)
    1. [Outlook Security Pop-up](FAQs---Outlook-Security)
    1. [COM Errors](FAQs---COM-Errors)
