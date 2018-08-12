@@ -41,7 +41,7 @@ This often relates to Outlook either not being ready to service OGCS connecting 
 
 ## 0x80004023
 As per [Issue 160](https://outlookgooglecalendarsync.codeplex.com/workitem/160): 
-> "It is actually an Office installer/uninstaller issue. I used to have Outlook 2010, and then upgraded to 2013. Unfortunately, Office did not uninstall some old registry when it upgraded. One was 64-bit the other was 32-bit. So I had to launch the 32-bit regedit and delete/rename the entry in: `HKEY_CLASSES_ROOT\CLSID{0006F03A-0000-0000-C000-000000000046}`
+> "It is actually an Office installer/uninstaller issue. I used to have Outlook 2010, and then upgraded to 2013. Unfortunately, Office did not uninstall some old registry when it upgraded. One was 64-bit the other was 32-bit. So I had to launch the 32-bit regedit and delete/rename the entry in: `HKEY_CLASSES_ROOT\CLSID\{0006F03A-0000-0000-C000-000000000046}`
 
 ## 0x80010100 - RPC_E_SYS_CALL_FAILED
 If you are in a corporate Exchange environment and have recently changed your network Active Directory account password, check that you have also updated the cached password for your Exchange account in Outlook.
@@ -50,7 +50,24 @@ If you are in a corporate Exchange environment and have recently changed your ne
 This may happen if you have uninstalled Outlook 2013 and reinstalled an older version, or installed Lync 2013 alongside Outlook 2010. These types of situation [require registry fixes](#registry-fixes). One user reported needing to delete the registry keys and reinstall Office.
 
 ## 0x80029C4A - TYPE__E__CANTLOADLIBRARY
-This is likely due to a recent install or upgrade/patch of office. Try rebooting. If still no luck, try a repair of Office. Finally, try each step in the [registry fixes](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/FAQs---COM-Errors#registry-fixes) section below ~~this [registry fix](http://social.technet.microsoft.com/wiki/contents/articles/18919.c-ppt-to-pdf-unable-to-cast-com-object-of-type-microsoft-office-interop-powerpoint-applicationclass-to-interface-type-microsoft-office-interop-powerpoint-application.aspx)~~.
+This is likely due to a recent install, upgrade/patch or downgrade of Office. Try rebooting and if still no luck, a repair of Office. 
+
+### Search for Invalid Registry Key
+If you have upgraded or downgraded the release of Office (eg from 2013 to 2016 and back again), the following is worth checking.
+
+1. Go to `Start` > `Run` > Type `regedit` and press `Enter`. It will open the Windows Registry.
+1. Click on `HKEY_CLASSES_ROOT` and press `Ctrl`+`F` to search for the Outlook CLSID: `{0006F03A-0000-0000-C000-000000000046}`
+1. Find the result for the folder name matching the CLSID, likely `HKCR\CLSID\{0006F03A-0000-0000-C000-000000000046}`
+1. Expand the folder and click on `TypeLib`. On the right-hand side you will see a default key entry which will be another CLSID - copy this CLSID for next step (eg `{00062FFF-0000-0000-C000-000000000046}`.
+1. Now type `typelib` on your keyboard to navigate to `HKEY_CLASSES_ROOT\TypeLib`.
+1. Click on the `TypeLib` folder and then press `Ctrl`+`F` and search for the other CLSID key which you copied in step 4.
+1. Once you find the CLSID, expand it you will see one or more folders with a [version number](#outlook-version-numbers), eg `9.5`.
+1. Expand each version number folder and all the sub-folders. Click on any `Win32` folder you find, and it will display a file path - using Windows Explorer, check that this file path actually exists. If the file does not exist, delete that `Win32` folder.
+
+For example, if `HKEY_CLASSES_ROOT\TypeLib\{00062FFF-0000-0000-C000-000000000046}\9.5\0\Win32` points to `C:\Program Files\Microsoft Office\Office15\MSOUTL.OLB` and that file does not exist, delete the registry key `Win32` folder.
+
+### General Registry Fixes
+Finally, if you did not find any invalid registry keys, try each step in the [registry fixes](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/FAQs---COM-Errors#registry-fixes) section below.
 
 ## 0x80040154 - REGDB_E_CLASSNOTREG
 Class not registered. Assuming you do actually have Outlook installed on the machine you are running OGCS from(!), then it would seem Outlook is not registered properly. 
