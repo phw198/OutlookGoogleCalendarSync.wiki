@@ -47,14 +47,18 @@ Pick your tool of choice and [contact me directly](https://github.com/phw198) wi
 
 # Applying a Hotfix
 If the issue requires a fix, a hotfix exe will be posted to the Issue page. To test it:
-* Find the location where the application executable is running from
-   * Run the OGCS application and go to the "About" tab
-   * Double-click the "Running From" value to open the path in Windows Explorer
-	* The directory will be something like:  
+
+## Check You are on the Latest Alpha Release
+* Run the OGCS application and go to the "About" tab
+* Make sure the first three sets of numbers matches that of the hotfix. For example, if hotfix `2.7.6.3` has been release, you need to be running `2.7.6.0`. If you are on a previous version, eg `2.7.4.0`, you must upgrade before applying the hotfix.
+
+## Find the Location Where the Application Executable is Running From
+* On the "About" tab double-click the "Running From" value to open the path in Windows Explorer
+   * The directory will be something like:  
 For a GitHub install: `C:\Users\<userid>\AppData\Local\OutlookGoogleCalendarSync\app-<release>`  
 For a CodePlex install:  `C:\Users\<userid>\AppData\Local\Apps\2.0\O34TLCEP.AVN\H5RWTN0D.K7V\outl..tion_a30846ba3587a523_0001.0002_913f995a9a064b8b`
 * Exit the OGCS application.
 * Copy or rename your existing OutlookGoogleCalendarSync.exe file
 * Download the hotfix zip file and extract it to your application directory
 * Run the application
-* Confirm in the "About" tab the version shows the hotfix number eg. `v2.3.3.1`
+* Confirm in the "About" tab the version shows the hotfix number eg. `2.7.6.3`
