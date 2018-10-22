@@ -40,7 +40,7 @@ These can be public (your files can be seen against your profile) or private (on
 Attach the file directly to the Issue. This will require you to change the filename extension from `.log` to `.txt`.
 
 ### Upload to Developer's Google Drive
-Post to my Google Drive via [CloudWok](http://cwok.me/u/OMrl) 
+Upload to my Google Drive via [this Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfj5RICB-L6jNyZ0EpvkRthN8n8VIlSMQqftS7lnIGmztBxnA/viewform) 
 
 ### Use Your Own DropBox/Google Drive
 Pick your tool of choice and [contact me directly](https://github.com/phw198) with a link to the file.
