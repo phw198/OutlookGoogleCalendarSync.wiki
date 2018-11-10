@@ -50,7 +50,7 @@ If you are in a corporate Exchange environment and have recently changed your ne
 This may happen if you have uninstalled Outlook 2013 and reinstalled an older version, or installed Lync 2013 alongside Outlook 2010. These types of situation [require registry fixes](#registry-fixes). One user reported needing to delete the registry keys and reinstall Office.
 
 ## 0x80029C4A - TYPE__E__CANTLOADLIBRARY
-This is likely due to a recent install, upgrade/patch or downgrade of Office. Try rebooting and if still no luck, a repair of Office. 
+This is likely due to a recent install, upgrade/patch or downgrade of Office. Try rebooting, a [repair of Office](#office-repair) and if still no luck, the following registry checks. 
 
 ### Search for Invalid Registry Key
 If you have upgraded or downgraded the release of Office (eg from 2013 to 2016 and back again), the following is worth checking.
