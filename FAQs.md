@@ -15,6 +15,7 @@
 - [How do I wipe/reset the configuration?](#how-do-i-wipereset-the-configuration)
 
 Known Issues
+- [Why Won't OGCS Upgrade? I Know There's a Later Version Released!](#why-wont-ogcs-upgrade-i-know-theres-a-later-version-released)
 - [Usage Limits Exceeded](#usage-limits-exceeded)
 - [Anti-Virus False Positives](#anti-virus-false-positives)
 - [Windows Defender SmartScreen Protected Your PC](#windows-defender-smartscreen-protected-your-pc)
@@ -70,6 +71,9 @@ If you wish to reset your configuration, so you can start the application as tho
 1. Restart OGCS
 
 ## Known Issues
+### Why Won't OGCS Upgrade? I Know There's a Later Version Released!
+If you are running a version of OGCS prior to v2.7.4.0, unfortunately GitHub [made a change](https://github.com/phw198/OutlookGoogleCalendarSync/issues/497) that broke the upgrade mechanism. You will need to [manually download at least v2.7.4](https://phw198.github.io/OutlookGoogleCalendarSync) for the upgrade process to work again.
+
 ### Usage Limits Exceeded
 Although Google do impose [usage limits](https://support.google.com/a/answer/2905486?hl=en-uk&hlrm=en), there appears to be [a bug](https://code.google.com/a/google.com/p/apps-api-issues/issues/detail?id=3363) related to events with multiple recipients with different email address domains. Therefore, if you are continually hitting this problem, try unchecking the sync attendees option.
 ```
