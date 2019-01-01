@@ -1,0 +1,22 @@
+From its inception, keeping OGCS free (as in [gratis](https://en.wikipedia.org/wiki/Gratis_versus_libre#Gratis)) and open source has been central to its development. 
+
+Additionally, making it available for free (as in [libre](https://en.wikipedia.org/wiki/Gratis_versus_libre#Libre) or "free as in free beer") has also been important and the tool remains fully functional, without any restrictions to its functionality.
+
+## So What's This About Donations of £10 or More?
+To encourage continued development of the tool and/or for users to show their appreciation, donations have always been central to Open Source Software. In return and as a thank you, for donations of £10 or more, the ability to hide the splash screen is provided as well as the option to suppress occasional prompts to help spread the word about OGCS on social media. Functionality for synchronising calendars remains unchanged.
+
+## I've Seen There is a Subscription Option Too?
+This is distinct from donations and is related to the limited daily quota offered by Google for programmatically accessing Google calendars. Users of OGCS all share a pooled quota, and as such, dependant on usage as a whole, it can be exhausted before the day is through and the next day's quota is available (at 08:00 UTC).
+
+For £12 per year, it is possible to be assigned into a different quota that won't be exhausted. Again synchronisation features are not affected, it is simply about quota usage which I cannot directly control.
+
+### Fair Usage
+To prevent users consuming a disproportionate amount of the limited quota, the maximum scheduled frequency of syncs are:
+* Every 2 hours if Push Sync from Outlook is enabled; otherwise
+* Every 15 minutes
+* Restricted to [1 year past and future](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/FAQs#why-cant-i-sync-more-than-1-year-past-or-future)
+
+It is possible to remove these limitations if a [personal API quota](https://phw198.github.io/OutlookGoogleCalendarSync/guide/google#advanceddeveloper-options) is configured.
+
+## But I've Donated and Now Being Asked to Subscribe As Well!
+No problem - if this happens, just email me (preferably with the PayPal donation email) asking for your donation to be switched over and used as your first year's subscription.
