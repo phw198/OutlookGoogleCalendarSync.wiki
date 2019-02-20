@@ -3,6 +3,8 @@ Although this is not yet available directly within OGCS, it is still [possible t
 
 From v2.7.2, OGCS can be run with additional parameters to specify different settings and logfiles for each instance.
 
+From v2.7.6, OGCS also supports two-way sync between a "common" calendar. For example, `Outlook Workplace 1` ↔️ `Google calendar` ↔️ `Outlook Workplace 2`.
+
 ## Fixing a Stubborn Calendar Sync with Full Sync
 If you encounter a calendar item that is always flagged for deletion but shouldn't be, it may be possible to resolve this by forcing a full synchronisation.
 
