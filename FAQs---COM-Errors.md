@@ -85,7 +85,7 @@ Make sure part of Microsoft Office (the `Ole32.dll` file that is located in the 
    * For 64 bit Windows: `%systemroot%\SysWoW64\regsvr32.exe %windir%\SysWoW64\Ole32.dll`
 1. In the `RegSvr32` dialog box, click `OK`.
 
-Then follow the 3 steps through below from [fix the interface](#1-fix-the-interface) to [ensure MSOUTL.LIB is registered](#3-ensure-msoutllib-is-registered) (the final step usually being the most important).
+Then [follow the 3 steps through below](#1-fix-the-interface) from ["Fix the Interface"](#1-fix-the-interface) to ["Ensure MSOUTL.LIB is Registered"](#3-ensure-msoutllib-is-registered) (the final step usually being the most important).
 
 ## 0x800401F3 - CO_E_CLASSSTRING
 > Invalid class string
