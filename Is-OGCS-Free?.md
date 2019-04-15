@@ -19,4 +19,4 @@ To prevent users consuming a disproportionate amount of the limited quota, the m
 It is possible to remove these limitations if a [personal API quota](https://phw198.github.io/OutlookGoogleCalendarSync/guide/google#advanceddeveloper-options) is configured.
 
 ## But I've Donated and Now Being Asked to Subscribe As Well!
-No problem - if this happens, just email me (preferably with the PayPal donation email) asking for your donation to be switched over and used as your first year's subscription.
+Don't worry - if this happens, just email me (preferably with the PayPal donation email) asking for your donation to be switched over and used as your first year's subscription.
