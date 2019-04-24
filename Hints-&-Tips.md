@@ -5,7 +5,7 @@ From v2.7.2, OGCS can be run with additional parameters to specify different set
 
 From v2.7.6, OGCS also supports two-way sync between a "common" calendar. For example, `Outlook Workplace 1` ↔️ `Google calendar` ↔️ `Outlook Workplace 2`.
 
-## Fixing a Stubborn Calendar Sync with Full Sync
+## Fixing a Stubborn Unwanted Deletion with Full Sync
 If you encounter a calendar item that is always flagged for deletion but shouldn't be, it may be possible to resolve this by forcing a full synchronisation.
 
 The following example is for a problematic Google item:
@@ -13,6 +13,19 @@ The following example is for a problematic Google item:
 1. Force a full sync by pressing and holding the `Shift` key while clicking the `Sync` button
 1. Set OGCS back to two-way sync, if necessary
 1. Perform a normal (differential) sync by just clicking `Sync` and confirm if the problem has been resolved
+
+### Removing All OGCS Metadata From Your Calendars
+:warning: This is a much more drastic measure than the above. It may, however, help resolve odd/unexplained sync behaviour - but **this is an advanced process** and likely should not be attempted unless suggested by the project owner [in an Issue](https://github.com/phw198/OutlookGoogleCalendarSync/issues).
+
+To facilitate the synchronisation, OGCS will hold extra pieces of information (metadata) against calendar entries. These can be removed by carrying out the following steps, which will revert your calendar(s) to a state resembling that before OGCS ever performed its first sync.
+
+1. Go to the `About` tab and double click the `Config In` file location to open Windows Explorer, then close OGCS
+1. From Windows Explorer, open `settings.xml` in a text editor and find the `ExtirpateOgcsMetadata` entry.
+1. Change its value from `false` to `true`, save the file and close it
+1. Start OGCS - you'll have a warning and a red sync button
+1. Click Sync and purge your calendars of metadata.
+1. Close OGCS and change the setting back to `false`
+1. Start OGCS and run a sync - all your items will get "reclaimed" on the first sync before subsequent syncs continue as normal
 
 ## Delayed Startup of OGCS
 :zap: This feature is now built in to OGCS from v2.5.3, but for reference there is also the below manual workaround too.
