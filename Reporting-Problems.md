@@ -62,4 +62,5 @@ If the issue requires a fix, a zipped hotfix executable will be posted to the Is
 * Copy or rename your existing `OutlookGoogleCalendarSync.exe` file
 * Download the hotfix zip file and extract it to your application directory, eg `app-2.7.8-alpha`
 * Run the OGCS application
+   * You may need to [unblock the hotfix executable](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/FAQs#windows-defender-smartscreen-protected-your-pc) if Windows Defender or some anti-virus has a problem with it.
 * Confirm in the "About" tab the version shows the hotfix number eg. `2.7.8.3`
