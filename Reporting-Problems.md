@@ -37,7 +37,10 @@ These can be public (your files can be seen against your profile) or private (on
    * If it's *private*, [contact me directly](https://github.com/phw198) with the URL.
 
 ### Attach File
-Attach the file directly to the Issue. This will require you to change the filename extension from `.log` to `.txt`.
+Attach the file directly to the Issue.  
+If you also want to upload older log files, for example if you have logging set at `FINE` and it is producing a lot of output, then this will require you to either:
+* change the end of the filename(s) to `.log` - i.e from `OGcalsync.log.2019-04-15` to `OGcalsync.log.2019-05-15.log`; or
+* to zip up all the logfiles (eg `issue-123-logs.zip`) and upload
 
 ### Upload to Developer's Google Drive
 Upload to my Google Drive via [this Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfj5RICB-L6jNyZ0EpvkRthN8n8VIlSMQqftS7lnIGmztBxnA/viewform) 
