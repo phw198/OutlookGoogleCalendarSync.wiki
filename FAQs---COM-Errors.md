@@ -34,7 +34,7 @@ For starters, it's never a bad idea to perform an Office Repair and see if that 
 ## 0x80004002 - E_NOINTERFACE 
 > No such interface supported
 
-This should be fixed with a simple [Office Repair](https://support.microsoft.com/en-us/help/2827747/missing-registry-information-can-cause-problems-with-the-outlook-objec).
+[This](https://support.microsoft.com/en-us/help/2827747/missing-registry-information-can-cause-problems-with-the-outlook-objec) should be fixed with a simple [Office Repair](#office-repair).
 
 ## 0x80004004 - E-Abort
 This often relates to Outlook either not being ready to service OGCS connecting to it, or your corporate policies are preventing connection. The error should now be avoidable from v2.6.0, which allows for a delayed startup of OGCS to help with the first issue, or enters a reduced functionality mode to avoid being blocked.
@@ -90,7 +90,7 @@ Then [follow the 3 steps through below](#1-fix-the-interface) from ["Fix the Int
 ## 0x800401F3 - CO_E_CLASSSTRING
 > Invalid class string
 
-This is usually seen in combination with [0x80004002](#0x80004002---e_nointerface), so apply the same solution.
+This is usually seen in combination with a subsequent second error. If a simple reboot and/or [Office Repair](#office-repair) doesn't stop the error, follow the guidance for fixing the second COM error reported.
 
 ## 0x84120009
 > Cannot complete the operation. You are not connected.
