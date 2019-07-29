@@ -70,10 +70,15 @@ For example, if `HKEY_CLASSES_ROOT\TypeLib\{00062FFF-0000-0000-C000-000000000046
 Finally, if you did not find any invalid registry keys, try each step in the [registry fixes](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/FAQs---COM-Errors#registry-fixes) section below.
 
 ## 0x80040154 - REGDB_E_CLASSNOTREG
-Class not registered. Assuming you do actually have Outlook installed on the machine you are running OGCS from(!), then it would seem Outlook is not registered properly. 
+> Class not registered.
+
+Assuming you do actually have Outlook installed on the machine you are running OGCS from(!), then it would seem Outlook is not registered properly.
+
+📌 A verified fix has not been reported (aside from uninstalling Office and reinstalling) by affected users, so please do [report back](https://github.com/phw198/OutlookGoogleCalendarSync/issues/new) if the below makes any difference or you find another solution.
 1. Open a cmd window as Administrator (right-click, run-as)
-1. `cd c:\windows\Microsoft.NET\Framework\v2.0.50727`
-1. `regasm <path-to-OGCS>\Microsoft.Office.Interop.Outlook.DLL`
+1. `cd c:\windows\Microsoft.NET\Framework64\v2.0.50727`
+1. `regasm <path-to-OGCS>\Microsoft.Office.Interop.Outlook.DLL`  
+eg `regasm %LOCALAPPDATA%\OutlookGoogleCalendarSync\app-2.8.0-beta\Microsoft.Office.Interop.Outlook.DLL`
 
 ## 0x80040155 - Interface not Registered
 This can be a particularly nasty problem. Follow through the steps:  
