@@ -27,6 +27,11 @@ To facilitate the synchronisation, OGCS will hold extra pieces of information (m
 1. Close OGCS and change the setting back to `false`
 1. Start OGCS and run a sync - all your items will get "reclaimed" on the first sync before subsequent syncs continue as normal
 
+## Mass Deleting Synced Items
+Sometimes it may be desirable to remove all the items that have been synced to a calendar, for example due to a misconfiguration or wanting to back out some testing. This is not built into OGCS, primarily because it is a dangerous operation that I don't want to make easily available. 
+
+However, I have provided a guide on [a semi-automated mechanism](https://github.com/phw198/OutlookGoogleCalendarSync/issues/125#issuecomment-490687859) - it is reasonably technical, but probably tempting if you don't want to have to manually delete hundreds of items!
+
 ## Delayed Startup of OGCS
 :zap: This feature is now built in to OGCS from v2.5.3, but for reference there is also the below manual workaround too.
 
