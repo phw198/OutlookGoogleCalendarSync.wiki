@@ -59,7 +59,7 @@ Of course, you could also completely turn off synchronisation of attendees in th
 
 :pushpin: If you were syncing attendees prior to v2.6.2 and wish to now cloak them, it is recommended to force this change for _all_ you events by pressing the `Shift` key whilst clicking the `Sync` button.
 
-:warning: If you delete an event with uncloaked attendees through your mobile Calendar app, this will also automatically notify the attendees! This is not something OGCS has control over.
+:warning: If you delete an event with uncloaked attendees through your mobile Calendar app, this will also automatically notify the attendees! Additionally, in the Google web calendar, when manually deleting an event with attendees it will prompt "Would you like to send cancellation emails to Google Calendar guests?", and even selecting "Do not send", it will send them anyway! This is not something OGCS has any control over beyond the aforementioned cloaking.
 
 ### Why am I the meeting organiser for all events?
 Even though you may not be the organiser in source calendar, you will find you _are_ the meeting organiser in the target calendar. This is a limitation of the Google API - the organiser must be the person who created the event (which is you through OGCS).
