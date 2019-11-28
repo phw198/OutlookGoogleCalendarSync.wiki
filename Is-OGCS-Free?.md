@@ -20,3 +20,8 @@ It is possible to remove these limitations if a [personal API quota](https://phw
 
 ## But I've Donated and Now Being Asked to Subscribe As Well!
 Don't worry - if this happens, just email me (preferably with the PayPal donation email) asking for your donation to be switched over and used as your first year's subscription.
+
+## What If I Change My Computer?
+Any donation or subscription is associated with the email address of the Google account with which you are using OGCS to sync your calendar. Therefore, if you reinstall OGCS onto a new computer, as long as you sync to the same Google account the ability to hide the splash screen and/or your subscription will retained.
+
+If you are using at least v2.7.6, the Google account being used by OGCS can be found under `Settings` > `Google` > `Connected Account`.
