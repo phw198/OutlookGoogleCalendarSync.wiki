@@ -37,6 +37,7 @@ However, I have provided a guide on [a semi-automated mechanism](https://github.
 
 If starting OGCS on startup of Windows causes problems with Outlooks own startup sequence, the following VBA script calls OGCS *after* Outlook has done its own startup things. 
 
+### Start OGCS After Outlook
 Copy and paste the code into Outlook's `ThisOutlookSession` VBA module (hit `Alt`+`F11` to open the editor).
 
 :round_pushpin: Remember to correct the paths to point to your OGCS installation folder.
