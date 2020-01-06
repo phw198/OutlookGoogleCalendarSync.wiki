@@ -1,4 +1,6 @@
-:floppy_disk: [Install Guide](Install-Guide)  
+:floppy_disk: [Installation](Install-Guide)  
+
+:arrow_double_up: [Upgrade](Upgrading)  
 
 :information_source: [FAQs &amp; Known Issues](FAQs)  
 
