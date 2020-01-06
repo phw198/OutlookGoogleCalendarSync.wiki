@@ -1,0 +1,26 @@
+|Upgrading|
+|:---|
+
+### Installed
+_For installed versions of OGCS_, the simplest method of upgrading is:
+1. Click the `About` tab
+1. Check the `Check for Alpha releases` box if appropriate
+1. Click `Check for Update`
+1. Opt to upgrade if a newer release is found
+
+If this method fails for some reason, you can simply download the latest `Setup.exe` from the `Downloads` section at the bottom of the [Releases](../releases) page, or from the [main website](https://phw198.github.io/OutlookGoogleCalendarSync), and execute the file once downloaded.
+
+### Portable
+_For versions of OGCS that have been extracted from the distributed ZIP file to a custom location_:
+
+:floppy_disk: Download the ZIP file from the `Downloads` section at the bottom of the [Releases](../releases) page, or from the [main website](https://phw198.github.io/OutlookGoogleCalendarSync).
+
+**To replace the current version**
+* Simply extract the new ZIP file into the same folder OGCS is currently running from
+
+**To retain the current version** (eg for rollback)
+* Copy the folder (eg. `C:\app\OGCS_v282` to `C:\app\OGCS_v283`)
+* Extract the new ZIP file into the new copied folder.
+
+:spiral_notepad: If the status of `Settings` > `Application Behaviour` > `Make application portable` is **un**checked (not the default setting), it is also advisable to copy the `settings.xml` file in `%APPDATA%\Outlook Google Calendar Sync` - eg to `settings-v282.xml`. This will allow for reverting back to the settings associated with `C:\app\OGCS_v282`.
+
