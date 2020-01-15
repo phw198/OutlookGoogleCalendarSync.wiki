@@ -1,6 +1,6 @@
-From its inception, keeping OGCS free (as in [gratis](https://en.wikipedia.org/wiki/Gratis_versus_libre#Gratis)) and open source has been central to its development. 
+From its inception, keeping OGCS free (as in [libre](https://en.wikipedia.org/wiki/Gratis_versus_libre#Libre) or "liberty") and open source has been central to its development. 
 
-Additionally, making it available for free (as in [libre](https://en.wikipedia.org/wiki/Gratis_versus_libre#Libre) or "free as in free beer") has also been important and the tool remains fully functional, without any restrictions to its functionality.
+Additionally, making it available for free (as in [gratis](https://en.wikipedia.org/wiki/Gratis_versus_libre#Gratis) or "free as in free beer") has also been important and the tool remains fully functional, without any restrictions to its functionality.
 
 ## So What's This About Donations of £10 or More?
 To encourage continued development of the tool and/or for users to show their appreciation, donations have always been central to Open Source Software. In return and as a thank you, for donations of £10 or more, the ability to hide the splash screen is provided as well as the option to suppress occasional prompts to help spread the word about OGCS on social media. Functionality for synchronising calendars remains unchanged.
