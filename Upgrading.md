@@ -25,4 +25,4 @@ _For versions of OGCS that have been extracted from the distributed ZIP file to 
 :spiral_notepad: If the status of `Settings` > `Application Behaviour` > `Make application portable` is **un**checked (not the default setting), it is also advisable to copy the `settings.xml` file in `%APPDATA%\Outlook Google Calendar Sync` - eg to `settings-v282.xml`. This will allow for reverting back to the settings associated with `C:\app\OGCS_v282`.
 
 #### Foot Notes
-1 [GitHub change breaks OGCS upgrade mechanism](https://github.com/phw198/OutlookGoogleCalendarSync/issues/497)
+<sup>1</sup> [GitHub change breaks OGCS upgrade mechanism](https://github.com/phw198/OutlookGoogleCalendarSync/issues/497)
