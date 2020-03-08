@@ -41,7 +41,7 @@ If starting OGCS on startup of Windows causes problems with Outlooks own startup
 Copy and paste the code into Outlook's `ThisOutlookSession` VBA module (hit `Alt`+`F11` to open the editor).
 
 :round_pushpin: Remember to correct the paths to point to your OGCS installation folder.
-```
+```vba
 ' Startup: runs on Outlook start up
 Private Declare Function ShellExecute Lib "Shell32.dll" Alias "ShellExecuteA" ( _
   ByVal hwnd As Long, _
