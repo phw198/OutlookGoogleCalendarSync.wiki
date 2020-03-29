@@ -90,6 +90,8 @@ This may happen if you have Google Chrome as your default browser and have previ
 ### Copied Outlook Appointments Cause Unexpected Deletions
 When two-way sync is configured and an already synced Outlook appointment is copied (either by `Ctrl+C`&`Ctrl+V` or `Ctrl`+`Click and drag`), **OGCS must be running in the background**. If it is not, deletions of the both the original and copied calendar entries will propagate across both Google and Outlook.
 
+Update: For some users it may not be possible to have OGCS always running in the background, so some [VBA code has been provided instead](https://github.com/phw198/OutlookGoogleCalendarSync/tree/outlook-vba) that runs natively inside Outlook. 
+
 ### Usage Limits Exceeded
 Although Google do impose [usage limits](https://support.google.com/a/answer/2905486?hl=en-uk&hlrm=en), there appears to be [a bug](https://code.google.com/a/google.com/p/apps-api-issues/issues/detail?id=3363) related to events with multiple recipients with different email address domains. Therefore, if you are continually hitting this problem, try unchecking the sync attendees option.
 ```
