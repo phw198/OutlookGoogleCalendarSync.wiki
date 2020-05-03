@@ -8,7 +8,7 @@ _For installed versions of OGCS_, the simplest method of upgrading is:
 1. Click `Check for Update`
 1. Opt to upgrade if a newer release is found
 
-If this method fails for some reason<sup>([1](#foot-notes))</sup>, you can simply download the latest `Setup.exe` from the `Downloads` section at the bottom of the [Releases](../releases) page, or from the [main website](https://phw198.github.io/OutlookGoogleCalendarSync), and execute the file once downloaded.
+If this method fails for some reason<sup>([1](#foot-notes))</sup>, you can simply download the latest `Setup.exe` from the `Assets` section at the bottom of the [Releases](../releases) page, or from the [main website](https://phw198.github.io/OutlookGoogleCalendarSync), and execute the file once downloaded.
 
 ### Portable
 _For versions of OGCS that have been extracted from the distributed ZIP file to a custom location_:
