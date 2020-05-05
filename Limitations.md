@@ -12,6 +12,8 @@ Unfortunately, there is no way to detect moved items in Google.
 ## 2-Way Sync
 
 ### Outlook Appointment Copy & Paste
-If the OGCS application is not running in the background when an already synced Outlook appointment is copy and pasted, this can cause unexpected deletions and/or duplications when the next OGCS sync runs. To mitigate this, it is possible to [manually deploy Outlook VBA code](https://github.com/phw198/OutlookGoogleCalendarSync/tree/outlook-vba) that can run and prevent this happening when OGCS is not running.
+When two-way sync is configured and an already synced Outlook appointment is copied (either by `Ctrl+C`&`Ctrl+V` or `Ctrl`+`Click and drag`), **OGCS must be running in the background**. If it is not, deletions of the both the original and copied calendar entries will propagate across both Google and Outlook.
+
+To mitigate this, and for users for whom it may not be possible to have OGCS always running in the background, [VBA code has also been provided](https://github.com/phw198/OutlookGoogleCalendarSync/tree/outlook-vba) that runs natively inside Outlook. 
 
 ### 
