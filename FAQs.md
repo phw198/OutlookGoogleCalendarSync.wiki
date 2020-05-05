@@ -38,6 +38,8 @@ If you are looking to sync years and years of calendar, then more likely a one o
 ### Why the restriction on sync schedule?
 As per the [User Guide](https://phw198.github.io/OutlookGoogleCalendarSync/guide/syncoptions#when), scheduled syncs are restricted to a maximum frequency of 15 minutes, or 120 minutes if Push Sync is also enabled. This is to encourage a type of fair usage policy, in which individual users cannot consume a disproportionate amount of the limited quota provided by Google for OGCS.
 
+Given Push Sync triggers an automatic sync within 2 minutes of any calendar change within Outlook, an additional scheduled sync should only be required one or twice a day, if at all.
+
 ### What does the "Merge with existing entries" option do?
 This will preserve calendar events that were not created by this tool, or are not related to the content you are syncing, you can select this option to stop the tool deleting them.  
 
