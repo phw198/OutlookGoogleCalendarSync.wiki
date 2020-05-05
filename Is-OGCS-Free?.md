@@ -1,3 +1,6 @@
+| [FAQs](FAQs) > Is OGCS Free? |
+|:--- 
+
 From its inception, keeping OGCS free (as in [libre](https://en.wikipedia.org/wiki/Gratis_versus_libre#Libre) or "liberty") and open source has been central to its development. 
 
 Additionally, making it available for free (as in [gratis](https://en.wikipedia.org/wiki/Gratis_versus_libre#Gratis) or "free as in free beer") has also been important and the tool remains fully functional, without any restrictions to its functionality.
