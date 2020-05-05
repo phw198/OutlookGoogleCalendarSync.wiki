@@ -1,0 +1,67 @@
+## Known Issues
+- [Why Won't OGCS Upgrade? I Know There's a Later Version Released!](#why-wont-ogcs-upgrade-i-know-theres-a-later-version-released)
+- ["Page cannot be displayed" After Authorising OGCS To Access My Calendar](#page-cannot-be-displayed-after-authorising-ogcs-to-access-my-calendar)
+- [Usage Limits Exceeded](#usage-limits-exceeded)
+- [Anti-Virus False Positives](#anti-virus-false-positives)
+- [Windows Defender SmartScreen Protected Your PC](#windows-defender-smartscreen-protected-your-pc)
+- [Old Events Not Observing Daylight Saving](#old-events-not-observing-daylight-saving)
+
+### Why Won't OGCS Upgrade? I Know There's a Later Version Released!
+If you are running a version of OGCS prior to v2.7.4.0, unfortunately GitHub [made a change](https://github.com/phw198/OutlookGoogleCalendarSync/issues/497) that broke the upgrade mechanism. You will need to [manually download at least v2.7.4](https://phw198.github.io/OutlookGoogleCalendarSync) for the upgrade process to work again.
+
+### "Page cannot be displayed" After Authorising OGCS To Access My Calendar
+This may happen if you have Google Chrome as your default browser and have previously accessed a website on `https://localhost` - something web developers or people in IT may do. To resolve this, there are several options available:
+* Change the start of the URL from `https://` to `http://`
+* Perform a hard refresh by pressing
+   * `Ctrl+F5`, or
+   * `F12` and then right-click the refresh button and `Hard Reload` or `Empty Cache and Hard Reload`
+* At the start of the authorisation process, copy the URL out to 
+   * an Incognito Chrome window (`Ctrl+Shift+N`)
+   * a different browser
+
+### Usage Limits Exceeded
+Although Google do impose [usage limits](https://support.google.com/a/answer/2905486?hl=en-uk&hlrm=en), there appears to be [a bug](https://code.google.com/a/google.com/p/apps-api-issues/issues/detail?id=3363) related to events with multiple recipients with different email address domains. Therefore, if you are continually hitting this problem, try unchecking the sync attendees option.
+```
+Unable to add new entries into the Google Calendar. The following error occurred:
+Google.Apis.Requests.RequestError
+Calendar usage limits exceeded. [403](403)
+Errors [
+Message[Calendar usage limits exceeded.](Calendar-usage-limits-exceeded.) Location[ - ](---)  
+Reason[quotaExceeded](quotaExceeded) Domain[usageLimits](usageLimits)
+```
+
+### Anti-Virus False Positives
+<div align="center">:star2: <b>As of v2.7.3 OGCS executable files are now code-signed which, over time,<br/>
+will help anti-virus software to trust it and thus render the following information obsolete</b> :star2: </div>
+<br/>
+
+Some AV software may falsely report OGCS as a virus. This is likely due to OGCS accessing the Outlook address book to determine the email address of meeting attendees, which is required in order to sync them.
+
+This being a spare-time project, there's no way I can submit every release of OGCS to every over-zealous AV vendor - support from the user community in doing so would be greatly appreciated :+1: 
+
+False positive reporting links for some well known AV vendors:-
+* [AVG](https://www.avg.com/submit-sample)
+* [Avast](https://www.avast.com/false-positive-file-form.php)
+* [Bitdefender](https://www.bitdefender.com/submit/)
+* [F-Secure](https://www.f-secure.com/en/web/labs_global/submit-a-sample)
+* [Kapersky](https://virusdesk.kaspersky.com/)
+* [McAfee](https://kc.mcafee.com/corporate/index?page=content&id=KB85567)
+* [Symantec](https://submit.symantec.com/false_positive/) / [Norton](https://support.norton.com/sp/en/uk/home/current/solutions/kb20100222230832EN_EndUserProfile_en_us)
+
+#### Windows Defender SmartScreen Protected Your PC
+![](https://user-images.githubusercontent.com/36067896/35723935-50ae0db0-07fc-11e8-9b61-4cde3e0b784e.png)
+
+This is normally the Windows 10 Edge browser marking files that are downloaded from the internet (especially executable files) as blocked by default. To unblock your OGCS download:
+1. For `Setup.exe` right-click the file and select `Properties`
+1. In the bottom right hand corner, click the `Unblock` button.
+1. Execute `Setup.exe`
+
+If you are wanting to use the portable zip release, either double-click the `Windows Defender SmartScreen Unblock.ps1` file or follow these steps manually:
+1. `Winkey+R` and type `powershell`
+1. Change directory to the extracted files
+`cd C:\my\extracted\files\directory`
+1. `Get-ChildItem | Unblock-File`
+1. Now run OGCS by double clicking the executable.
+
+### Old Events Not Observing Daylight Saving
+As per [Issue 239](https://outlookgooglecalendarsync.codeplex.com/workitem/239), it appears [Outlook may not recalculate the new time properly](https://support.microsoft.com/en-us/kb/931667). In this case, you need to re-open the problematic appointment(s), change the start time, change it back and then save it.
