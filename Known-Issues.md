@@ -1,3 +1,6 @@
+| [FAQs](FAQs) > Known Issues |
+|:--- 
+
 ## Known Issues
 - [Why Won't OGCS Upgrade? I Know There's a Later Version Released!](#why-wont-ogcs-upgrade-i-know-theres-a-later-version-released)
 - ["Page cannot be displayed" After Authorising OGCS To Access My Calendar](#page-cannot-be-displayed-after-authorising-ogcs-to-access-my-calendar)
