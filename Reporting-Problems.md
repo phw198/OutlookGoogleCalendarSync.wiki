@@ -2,7 +2,7 @@
 
 A lot of work has gone into this project, aiming to cater for many different versions of Outlook and types of usage. If you discover a bug, please help squash it! :beetle: 
 
-1. Make sure you are using the [latest release](../releases/latest) (alpha if available).
+1. Make sure you are using the [latest release](../releases) (alpha if available).
    * Upgrade through OGCS by going to `About > Check For Update`
 1. [Search existing Issues](../issues) - see if it's already been reported.
    * There may already be a hotfix available.
@@ -13,7 +13,7 @@ A lot of work has gone into this project, aiming to cater for many different ver
 :no_entry_sign: Do not post issues about Outlook security pop-ups unless you have [read and understood why it's happening](FAQs#what-is-this-security-pop-up-i-keep-getting) and have something further to add.
 
 ## Submitting an Issue
-Create a [new Issue](../issues/new)? Describe the problem, including:
+Create a [new Bug Report](../issues/new/choose) Issue. Describe the problem, including:
 1. Version of OGCS
 1. What you did to produce the problem
 1. Does it repeatedly happen/is it a reproducible issue 
