@@ -16,7 +16,7 @@ For starters, it's never a bad idea to perform an Office Repair and see if that 
 :information_source: For any registry fixes, the CLSID for Outlook is `{0006F03A-0000-0000-C000-000000000046}`
 
 :spiral_notepad: If there is no solution below for your particular error code, or the solution provided doesn't work, please 
-1. [raise an issue](https://github.com/phw198/OutlookGoogleCalendarSync/issues/new) and 
+1. [raise a Bug Report issue](https://github.com/phw198/OutlookGoogleCalendarSync/issues/new/choose) and 
 1. [attach your `OGcalsync.log` file](Reporting-Problems#locating-your-ogcalsynclog-file).
 
 # Error Codes
