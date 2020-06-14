@@ -1,13 +1,21 @@
 # Limitations
 
-## Moving Calendar Items Through Sync Window Bounds
+## Calendar Items Moving Through Sync Window Bounds
+
+### Manually moving an appointment you own
 Depending whether an item is moved into or out of the synced date range, it may cause a duplicate to be created in the target calendar, or the original to be deleted.
 
-### Outlook Appointments
+#### Outlook Appointments
 From v2.8.4, OGCS should be able to detect this situation occuring and automatically advise and alter the sync window date-range accordingly, thus preventing incorrect creations/deletions.
 
-### Google Events
+#### Google Events
 Unfortunately, there is no way to detect moved items in Google.
+
+### Past recurring meeting instance rescheduled, then cancelled by organiser
+
+Consider a recurring meeting to which you have been invited, but an instance in the past has been rescheduled to the future. If the rescheduled item is outside of your synced date range but the new date inside, the rescheduled item _will_ be synced. However, if it is subsequently cancelled, due to limitations within Outlook the deletion will _not_ be synced. 
+
+The workaround is to increase the past number of days being synced by OGCS, in order that the original date of such cancellations are still within the synced date range.
 
 ## 2-Way Sync
 
