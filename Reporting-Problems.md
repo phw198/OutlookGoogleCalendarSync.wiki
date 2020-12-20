@@ -34,7 +34,7 @@ Otherwise open Windows Explorer and in the address bar enter `%APPDATA%\Outlook 
 These can be public (your files can be seen against your profile) or private (only those with the link can see it).
 * Create a [new gist](https://gist.github.com/), paste in your `OGcalsync.log` contents and save it.
    * If it's *public*, copy the URL to the comment of the Issue it's related to.
-   * If it's *private*, [contact me directly](https://github.com/phw198) with the URL.
+   * If it's *private*, [email me](mailto:11843015+phw198@users.noreply.github.com) with the URL, or [view my GitHub profile page](https://github.com/phw198) for other ways of contacting.
 
 ### Attach File
 Attach the file directly to the Issue.  
@@ -46,7 +46,7 @@ If you also want to upload older log files, for example if you have logging set 
 Upload to my Google Drive via [this Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfj5RICB-L6jNyZ0EpvkRthN8n8VIlSMQqftS7lnIGmztBxnA/viewform) 
 
 ### Use Your Own DropBox/Google Drive
-Pick your tool of choice and [contact me directly](https://github.com/phw198) with a link to the file.
+Pick your tool of choice and [email me](mailto:11843015+phw198@users.noreply.github.com) with a link to the file, or [view my GitHub profile page](https://github.com/phw198) for other ways of contacting.
 
 # Applying a Hotfix
 If the issue requires a fix, a zipped hotfix executable will be posted to the Issue page. To test it:
