@@ -15,6 +15,7 @@
 - [Why am I getting duplicates created?](#why-am-i-getting-duplicates-created)
 - [Why are my meeting attendees getting notified of updates to Events in Google?!](#why-are-my-meeting-attendees-getting-notified-of-updates-to-events-in-google)
 - [Why am I the meeting organiser for all events?](#why-am-i-the-meeting-organiser-for-all-events)
+- [How do I resolve the error "too many Outlook items open"?](#how-do-i-resolve-the-error-too-many-outlook-items-open)
 - [How do I wipe/reset the configuration?](#how-do-i-wipereset-the-configuration)
 
 ### Why isn't it finding any Outlook calendar items?
@@ -62,6 +63,15 @@ Of course, you could also completely turn off synchronisation of attendees in th
 
 ### Why am I the meeting organiser for all events?
 Even though you may not be the organiser in source calendar, you will find you _are_ the meeting organiser in the target calendar. This is a limitation of the Google API - the organiser must be the person who created the event (which is you through OGCS).
+
+### How do I resolve the error "too many Outlook items open"?
+> The number of items that can be opened at one time has been limited by the server administrator. First, close any open messages, or remove attachments and pictures from unsent messages you are composing.
+
+This may affect those syncing with Outlook Exchange accounts, which have not been configured for a cached connection. The first thing to try is [enabling a cached connection](https://support.microsoft.com/en-us/office/turn-on-cached-exchange-mode-7885af08-9a60-4ec3-850a-e221c1ed0c1c).
+
+Other workarounds within OGCS configuration may be:
+* Reducing the date range you are syncing
+* Removing any Outlook category in/exclusion criteria 
 
 ### How do I wipe/reset the configuration?
 If you wish to reset your configuration, so you can start the application as though it's a fresh install:-
