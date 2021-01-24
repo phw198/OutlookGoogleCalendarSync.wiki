@@ -49,7 +49,9 @@ Upload to my Google Drive via [this Google Form](https://docs.google.com/forms/d
 Pick your tool of choice and [email me](mailto:11843015+phw198@users.noreply.github.com) with a link to the file, or [view my GitHub profile page](https://github.com/phw198) for other ways of contacting.
 
 # Applying a Hotfix
-If the issue requires a fix, a zipped hotfix executable will be posted to the Issue page. To test it:
+If the issue requires a fix, a zipped hotfix executable will be posted to the Issue page. Note that hotfixes posted across different issues are not cumulative unless specifically stated - i.e hotfix 2.7.8.5 on issue 321 does not include hotfix 2.7.8.3 from issue 123.
+
+To test a hotfix:
 
 ## Check You are on the Latest Alpha Release
 * Run the OGCS application and go to the "About" tab
