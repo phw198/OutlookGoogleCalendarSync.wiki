@@ -20,7 +20,7 @@ The workaround is to increase the past number of days being synced by OGCS, in o
 ## 2-Way Sync
 
 ### Outlook Appointment Copy & Paste
-When two-way sync is configured and an already synced Outlook appointment is copied (either by `Ctrl+C`&`Ctrl+V` or `Ctrl`+`Click and drag`), **OGCS must be running in the background, but not actively syncing**. If either OGCS is not running or the appointment copy takes place during a sync, deletions of the both the original and copied calendar entries will propagate across both Google and Outlook.
+When two-way sync is configured and an already synced Outlook appointment is copied (either by `Ctrl+C`&`Ctrl+V` or `Ctrl`+`Click and drag`), **OGCS must be running in the background**. If OGCS is not running, deletions of the both the original and copied calendar entries will propagate across both Google and Outlook.
 
 To mitigate this, and for users for whom it may not be possible to have OGCS always running in the background, [VBA code has also been provided](https://github.com/phw198/OutlookGoogleCalendarSync/tree/outlook-vba) that runs natively inside Outlook. 
 
