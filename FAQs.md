@@ -13,6 +13,7 @@
 - [Why the restriction on sync schedule](#why-the-restriction-on-sync-schedule)
 - [What does the "Merge with existing entries" option do?](#what-does-the-merge-with-existing-entries-option-do)
 - [Why am I getting duplicates created?](#why-am-i-getting-duplicates-created)
+- [Why Am I getting undeliverable notifications from Google for recipients \*\*\*@\*\*\*.ogcs](#why-am-i-getting-undeliverable-notifications-from-google-for-recipients-ogcs)
 - [Why are my meeting attendees getting notified of updates to Events in Google?!](#why-are-my-meeting-attendees-getting-notified-of-updates-to-events-in-google)
 - [Why am I the meeting organiser for all events?](#why-am-i-the-meeting-organiser-for-all-events)
 - [How do I resolve the error "too many Outlook items open"?](#how-do-i-resolve-the-error-too-many-outlook-items-open)
@@ -50,10 +51,13 @@ However, it's recommended to sync to a dedicated calendar (contains no other ite
 This may be because you have migrated from a different tool to this one, or used an earlier version of it which had a known issue with recurrent events. Please ensure you have `Disable deletions` **un**checked.
 If you have `Merge with existing entries` checked, then only items that you have deleted in the source calendar (eg Outlook) will be deleted in the target calendar (e.g. Google).
 
+### Why am I getting undeliverable notifications from Google for recipients \*\*\*@\*\*\*.ogcs?
+See [Why are my meeting attendees getting notified of updates to Events in Google?!](#why-are-my-meeting-attendees-getting-notified-of-updates-to-events-in-google)
+
 ### Why are my meeting attendees getting notified of updates to Events in Google?!
 Unfortunately, this is nothing OGCS is doing, but several reports of it have been made. It would appear from several similar postings on Google's forums ([here](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=0ahUKEwihqoj_-LbKAhUF7HIKHV35CxoQFggzMAI&url=https%3A%2F%2Fproductforums.google.com%2Fforum%2F%23!msg%2Fcalendar%2F6ACPsXS-THY%2FgWIMNbSfWrAJ&usg=AFQjCNFMiyAjsabDJnRw9goP7Hvv6An2xg&sig2=quHjK_CYSAuEV-rdd-cxFw) and [here](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwihqoj_-LbKAhUF7HIKHV35CxoQFgggMAA&url=http%3A%2F%2Fproductforums.google.com%2Fd%2Ftopic%2Fcalendar%2F6ACPsXS-THY&usg=AFQjCNGK2O1Bm8KrgQStnKPxmx8lQSAduQ&sig2=YzdE8mE8X0Njhopx8rq2Rg)), that this was an issue that plagued it's own original calendar sync tool...but was never resolved.
 
-In response to this, from v2.6.2, by default OGCS will append ".ogcs" to the email address of the meeting attendees. By "cloaking" the real email address in this way, if Google _does_ attempt to send out unsolicited email, it will be undeliverable. The side effect of this is you may notice undeliverable notifications in your Gmail (evidence the cloaking has prevented the email reaching the meeting attendees).
+In response to this, from v2.6.2, by default OGCS will append `.ogcs` to the email address of the meeting attendees. By "cloaking" the real email address in this way, if Google _does_ attempt to send out unsolicited email, it will be undeliverable. The side effect of this is you may notice undeliverable notifications in your Gmail (evidence the cloaking has prevented the email reaching the meeting attendees).
 
 Of course, you could also completely turn off synchronisation of attendees in the settings of OGCS.
 
