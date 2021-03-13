@@ -25,6 +25,7 @@ For starters, it's never a bad idea to perform an Office Repair and see if that 
 [0x80004023](#0x80004023)  
 [0x80010100 - RPC_E_SYS_CALL_FAILED](#0x80010100---rpc_e_sys_call_failed)  
 [0x8002801D - TYPE_E_LIBNOTREGISTERED](#0x8002801d---type_e_libnotregistered)  
+[0x8002802B - TYPE_E_ELEMENTNOTFOUND](#0x8002802b---type_e_elementnotfound)  
 [0x80029C4A - TYPE__E__CANTLOADLIBRARY](#0x80029c4a---type__e__cantloadlibrary)  
 [0x80040154 - REGDB_E_CLASSNOTREG](#0x80040154---regdb_e_classnotreg)  
 [0x80040155 - Interface not Registered](#0x80040155---interface-not-registered)  
@@ -48,6 +49,9 @@ If you are in a corporate Exchange environment and have recently changed your ne
 
 ## 0x8002801D - TYPE_E_LIBNOTREGISTERED
 This may happen if you have uninstalled Outlook 2013 and reinstalled an older version, or installed Lync 2013 alongside Outlook 2010. These types of situation [require registry fixes](#registry-fixes). One user reported needing to delete the registry keys and reinstall Office.
+
+## 0x8002802B - TYPE_E_ELEMENTNOTFOUND
+This has been reported under [Issue #999](https://github.com/phw198/OutlookGoogleCalendarSync/issues/999) which is still unresolved, though it may be fixed by following the same instructions as [0x80029C4A](#0x80029c4a---type__e__cantloadlibrary). Please update issue 999 if this is so, or would like to troubleshoot further.
 
 ## 0x80029C4A - TYPE__E__CANTLOADLIBRARY
 This is likely due to a recent install, upgrade/patch or downgrade of Office. Try rebooting, a [repair of Office](#office-repair) and if still no luck, the following registry checks. 
