@@ -6,11 +6,7 @@ Unfortunately, these normally signify a problem with your local install of Micro
 Here we've tried to collate some of the common fixes. 
 
 ### Office Repair
-For starters, it's never a bad idea to perform an Office Repair and see if that improves things:-
-- Open Control Panel and "Uninstall a Program"
-- Select the "Microsoft Office" program and click "Change"
-- Select "Quick Repair" and click "Repair"
-- Start OGCS
+For starters, it's a good idea to [perform an Office Repair](https://support.microsoft.com/en-us/office/repair-an-office-application-7821d4b6-7c1d-4205-aa0e-a6b40c5bb88b) and see if that improves things.
 
 ### Notes
 :information_source: For any registry fixes, the CLSID for Outlook is `{0006F03A-0000-0000-C000-000000000046}`
