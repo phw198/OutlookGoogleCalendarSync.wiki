@@ -62,7 +62,7 @@ If you have upgraded or downgraded the release of Office (eg from 2013 to 2016 a
 1. Now type `typelib` on your keyboard to navigate to `HKEY_CLASSES_ROOT\TypeLib`.
 1. Click on the `TypeLib` folder and then press `Ctrl`+`F` and search for the other CLSID key which you copied in step 4.
 1. Once you find the CLSID, expand it you will see one or more folders with a [version number](#outlook-version-numbers), eg `9.5`.
-1. Expand each version number folder and all the sub-folders. Click on any `Win32` folder you find, and it will display a file path - using Windows Explorer, check that this file path actually exists. If the file does not exist, delete that `Win32` folder.
+1. Expand each version number folder and all the sub-folders. Click on any `Win32` folder you find, and it will display a file path - using Windows Explorer, check that this file path actually exists. If the file does not exist, delete that `Win32` folder. Note, this folder is related to 32-bit Office and may cause problems if you are now running 64-bit Office.
 
 For example, if `HKEY_CLASSES_ROOT\TypeLib\{00062FFF-0000-0000-C000-000000000046}\9.5\0\Win32` points to `C:\Program Files\Microsoft Office\Office15\MSOUTL.OLB` and that file does not exist, delete the registry key `Win32` folder.
 
@@ -116,6 +116,7 @@ Use this table as a reference as guided in the following sections.
 |Outlook 2010|9.4|
 |Outlook 2013|9.5|
 |Outlook 2016|9.6|
+|Outlook 2019|9.7|
 
 ## 1. Fix the Interface
 1. Access the Windows Registry Editor via `Start` > `Run` > Type `Cmd` and `Enter` > Type `RegEdt32` and `Enter`.
