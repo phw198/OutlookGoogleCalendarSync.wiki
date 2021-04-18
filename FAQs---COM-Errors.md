@@ -136,12 +136,13 @@ Use this table as a reference as guided in the following sections.
 ## 3. Ensure `MSOUTL.LIB` is Registered
 
 1. In the previous [fix the typelib](#2-fix-the-typelib) section, make sure that the registry key value ending with `MSOUTL.OLB` is pointing to a valid file location. The key location should be something like `HKEY_CLASSES_ROOT\TypeLib\{00062FFF-0000-0000-C000-000000000046}\9.6\0\Win64`
+    1. Also make sure the case in the registry key value fully matches the actual directory path - for example `..\root\..` vs `..\Root\..`
 1. We now need to make sure that file is properly registered.
     1. Download [regtlibv12.exe](https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/regtlibv12.exe) to your computer
     1. Go the Windows Start Menu and type `cmd`.
     1. In the search results, **right-click** `cmd.exe` and select `Run as Administrator...`
     1. Change directory to where you downloaded `regtlibv12.exe`, eg: `cd %USERPROFILE%\Downloads`
-    1. Execute the following command, where `<msoutl.olb file>` is the value taken from step #3:  
+    1. Execute the following command, where `<msoutl.olb file>` is the value taken from step #1:  
 `regtlibv12.exe "<msoutl.olb file>"`.  
 For example:  
 `regtlibv12.exe "C:\Program Files\Microsoft Office\root\Office16\MSOUTL.OLB"`
