@@ -115,8 +115,7 @@ Use this table as a reference as guided in the following sections.
 |Outlook 2007|9.3|
 |Outlook 2010|9.4|
 |Outlook 2013|9.5|
-|Outlook 2016|9.6|
-|Outlook 2019|9.7|
+|Outlook 2016, 2019, M365|9.6|
 
 ## 1. Fix the Interface
 1. Access the Windows Registry Editor via `Start` > `Run` > Type `Cmd` and `Enter` > Type `RegEdt32` and `Enter`.
