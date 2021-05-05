@@ -9,7 +9,7 @@ Depending whether an item is moved into or out of the synced date range, it may 
 From v2.8.4, OGCS should be able to detect this situation occuring and automatically advise and alter the sync window date-range accordingly, thus preventing incorrect creations/deletions.
 
 #### Google Events
-Unfortunately, there is no way to detect moved items in Google.
+Unfortunately, there is no way to detect moved items in Google. A workaround may be to increase the date range OGCS is syncing, thus reducing the likelihood an item is moved out of that synced range.
 
 ### Past recurring meeting instance rescheduled, then cancelled by organiser
 
