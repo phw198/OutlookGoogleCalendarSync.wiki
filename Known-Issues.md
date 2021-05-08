@@ -70,7 +70,7 @@ If you are wanting to use the portable zip release, either double-click the `Win
 As per [Issue 239](https://outlookgooglecalendarsync.codeplex.com/workitem/239), it appears [Outlook may not recalculate the new time properly](https://support.microsoft.com/en-us/kb/931667). In this case, you need to re-open the problematic appointment(s), change the start time, change it back and then save it.
 
 ### Outlook Spam/Junk Mail Interference
-As per Issue #1072, holding a programmatic connection open with Outlook appears to interfere with its spam mechanism and the notification messages that display above suspect messages. To workaround this, a hidden option is available with OGCS, forcing it to disconnect from Outlook inbetween syncs:
+As per [Issue 1072](https://github.com/phw198/OutlookGoogleCalendarSync/issues/1072), holding a programmatic connection open with Outlook appears to interfere with its spam mechanism and the notification messages that display above suspect messages. To workaround this, a hidden option is available with OGCS, forcing it to disconnect from Outlook inbetween syncs:
 
 1. Go to the `About` tab and double click on the path for "Config In" - this will open Windows Explorer
 1. Close OGCS
