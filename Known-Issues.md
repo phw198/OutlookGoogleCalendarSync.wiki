@@ -7,6 +7,7 @@
 - [Anti-Virus False Positives](#anti-virus-false-positives)
 - [Windows Defender SmartScreen Protected Your PC](#windows-defender-smartscreen-protected-your-pc)
 - [Old Events Not Observing Daylight Saving](#old-events-not-observing-daylight-saving)
+- [Outlook Spam/Junk Mail Interference](#outlook-spamjunk-mail-interference)
 
 ### Why Won't OGCS Upgrade? I Know There's a Later Version Released!
 If you are running a version of OGCS prior to v2.7.4.0, unfortunately GitHub [made a change](https://github.com/phw198/OutlookGoogleCalendarSync/issues/497) that broke the upgrade mechanism. You will need to [manually download at least v2.7.4](https://phw198.github.io/OutlookGoogleCalendarSync) for the upgrade process to work again.
@@ -67,3 +68,12 @@ If you are wanting to use the portable zip release, either double-click the `Win
 
 ### Old Events Not Observing Daylight Saving
 As per [Issue 239](https://outlookgooglecalendarsync.codeplex.com/workitem/239), it appears [Outlook may not recalculate the new time properly](https://support.microsoft.com/en-us/kb/931667). In this case, you need to re-open the problematic appointment(s), change the start time, change it back and then save it.
+
+### Outlook Spam/Junk Mail Interference
+As per Issue #1072, holding a programmatic connection open with Outlook appears to interfere with its spam mechanism and the notification messages that display above suspect messages. To workaround this, a hidden option is available with OGCS, forcing it to disconnect from Outlook inbetween syncs:
+
+1. Go to the `About` tab and double click on the path for "Config In" - this will open Windows Explorer
+1. Close OGCS
+1. In the Explorer window, find your `settings.xml` file and open in an editor
+1. Find the `DisconnectOutlookBetweenSync` line and change the value from `false` to `true`
+1. Save and start OGCS
