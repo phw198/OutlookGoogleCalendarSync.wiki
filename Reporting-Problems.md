@@ -34,7 +34,7 @@ Otherwise open Windows Explorer and in the address bar enter `%APPDATA%\Outlook 
 These can be public (your files can be seen against your profile) or private (only those with the link can see it).
 * Create a [new gist](https://gist.github.com/), paste in your `OGcalsync.log` contents and save it.
    * If it's *public*, copy the URL to the comment of the Issue it's related to.
-   * If it's *private*, [email me](mailto:11843015+phw198@users.noreply.github.com) with the URL, or [view my GitHub profile page](https://github.com/phw198) for other ways of contacting.
+   * If it's *private*, [email me](mailto:ogcs@paulwoolcock.co.uk) with the URL, or [view my GitHub profile page](https://github.com/phw198) for other ways of contacting.
 
 ### Attach File
 Attach the file directly to the Issue.  
