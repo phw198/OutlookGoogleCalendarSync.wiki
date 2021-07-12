@@ -46,7 +46,7 @@ If you also want to upload older log files, for example if you have logging set 
 Upload to my Google Drive via [this Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfj5RICB-L6jNyZ0EpvkRthN8n8VIlSMQqftS7lnIGmztBxnA/viewform) 
 
 ### Use Your Own DropBox/Google Drive
-Pick your tool of choice and [email me](mailto:11843015+phw198@users.noreply.github.com) with a link to the file, or [view my GitHub profile page](https://github.com/phw198) for other ways of contacting.
+Pick your tool of choice and [email me](mailto:ogcs@paulwoolcock.co.uk) with a link to the file, or [view my GitHub profile page](https://github.com/phw198) for other ways of contacting.
 
 # Applying a Hotfix
 If the issue requires a fix, a zipped hotfix executable will be posted to the Issue page. Note that hotfixes posted across different issues are not cumulative unless specifically stated - i.e hotfix 2.7.8.5 on issue 321 does not include hotfix 2.7.8.3 from issue 123.
