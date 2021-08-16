@@ -11,7 +11,7 @@ To encourage continued development of the tool and/or for users to show their ap
 ## I've Seen There is a Subscription Option Too?
 This is distinct from donations and is related to the limited daily quota offered by Google for programmatically accessing Google calendars. Users of OGCS all share a pooled quota, and as such, dependant on usage as a whole, it can be exhausted before the day is through and the next day's quota is available (at 08:00 UTC).
 
-For £12 per year, it is possible to be assigned into a different quota that won't be exhausted. Again synchronisation features are not affected, it is simply about quota usage which I cannot directly control.
+For £12 per year, it is possible to be assigned into a different quota that won't be exhausted. Again synchronisation features are not affected, it is simply about quota usage which I cannot directly control. The option to subscribe will only become available to those who have been affected by the quota being exhausted.
 
 ### Fair Usage
 To prevent users consuming a disproportionate amount of the limited quota, the maximum scheduled frequency of syncs are:
