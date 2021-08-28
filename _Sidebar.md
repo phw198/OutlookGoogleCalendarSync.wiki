@@ -8,6 +8,6 @@
 
 :bulb: [Hints &amp; Tips](Hints-&-Tips)  
 
-:beetle: [Reporting Problems](Reporting-Problems)  
+:lady_beetle: [Reporting Problems](Reporting-Problems)  
 
 :wastebasket: [Uninstall](Uninstall)  
