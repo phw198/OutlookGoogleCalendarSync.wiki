@@ -24,4 +24,7 @@ When two-way sync is configured and an already synced Outlook appointment is cop
 
 To mitigate this, and for users for whom it may not be possible to have OGCS always running in the background, [VBA code has also been provided](https://github.com/phw198/OutlookGoogleCalendarSync/tree/outlook-vba) that runs natively inside Outlook. 
 
-### 
+## "Focus Time" Created by Insights/Cortana
+OGCS can only see those in Outlook's "Master Category List". However, the focus time appointments are automatically assigned a category that is not part of this list and is therefore not available with the category list shown within OGCS. This means it is not possible to select focus time appointments in an `Include categories` OGCS configuration.
+
+![image](https://user-images.githubusercontent.com/11843015/134338438-79404c3b-b33f-414e-bf21-30a96476fcec.png)
