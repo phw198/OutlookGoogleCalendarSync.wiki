@@ -49,7 +49,8 @@ False positive reporting links for some well known AV vendors:-
 * [F-Secure](https://www.f-secure.com/en/web/labs_global/submit-a-sample)
 * [Kapersky](https://virusdesk.kaspersky.com/)
 * [McAfee](https://kc.mcafee.com/corporate/index?page=content&id=KB85567)
-* [Symantec](https://symsubmit.symantec.com/#fp_tab) / [Norton](https://support.norton.com/sp/en/uk/home/current/solutions/kb20100222230832EN_EndUserProfile_en_us)
+* [Norton](https://submit.norton.com/) - then click "Incorrectly Detected by Norton"
+* [Symantec](https://symsubmit.symantec.com/#fp_tab) - then click "Incorrectly Detected by Symantec"
 
 #### Windows Defender SmartScreen Protected Your PC
 ![](https://user-images.githubusercontent.com/36067896/35723935-50ae0db0-07fc-11e8-9b61-4cde3e0b784e.png)
