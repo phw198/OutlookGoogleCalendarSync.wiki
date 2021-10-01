@@ -1,17 +1,29 @@
 ## Configuration of Profiles is here! 
 <br/>
-:tada: It is now possible to set up more than one calendar for synchronisation - without the hassle of running multiple instances of OGCS :tada: 
-<br/><br/><br/>
+:tada: It is now possible to set up more than one calendar for synchronisation  
+
+:tada: No need to run multiple instances of OGCS
+<br/><br/>
 
 :warning: **Disclaimer:** This is a _significant_ progression with how OGCS works and as such, may cause "teething problems" / unexpected behaviour. Whilst I will do my best to provide support and fixes (after all, I want to get this feature out to everyone in the end!), there is an increased risk of something going wrong.
+<br/><br/>
 
-Profiles are therefore being made available to **early adopters**, with the understanding that issues are **a)** not unlikely and **b)** reported via [submission of a GitHub issue](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/Reporting-Problems).
+Profiles are therefore being made available to **early adopters**, who are keen to help make this new feature available in an official release.
 
 ### Becoming an Early Adopter
 
+#### What's Involved?
+Using a version of OGCS before it is released as an official alpha means you accept/agree:
+* issues are not unlikely
+* issues encountered should be reported via [submission of a GitHub issue](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/Reporting-Problems)
+* to assist the developer as appropriate to troubleshoot issues
+* to deploy releases as they are made available
+
+Still want to help? Read on!
+
 #### Manually Deploy the Release
 1. Ensure you are running the [latest alpha release](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/Upgrading): ![latest release](https://img.shields.io/github/release/phw198/OutlookGoogleCalendarSync/all.svg)
-1. Apply the release below in the same manner [as a hotfix](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/Reporting-Problems#applying-a-hotfix)
+1. Apply the release in the same manner [as a hotfix](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/Reporting-Problems#applying-a-hotfix)
     1. Backing up (make a copy or rename) the `OutlookGoogleCalendarSync.exe` and `OutlookGoogleCalendarSync.pdb` files is highly recommended if you wish to [roll back](#rolling-back).
 1. Go to `Settings` > `Application Behaviour` > :ballot_box_with_check: `Feedback errors to help improve OGCS`
 1. That's it!
@@ -29,7 +41,7 @@ If you need to revert back to the previous alpha release:
    * `OutlookGoogleCalendarSync.pdb`
    * `settings.xml`
 1. Rename your backed up files to re-instate them with the same names as above.
-   * Your `settings.xml` file will have been automatically backed up to `settings-v2.9.1.0.xml`
+   * Your original `settings.xml` file will have been automatically backed up to `settings-v2.9.1.0.xml`
 
 ## Releases
-
+Head over to [Issue 1307](https://github.com/phw198/OutlookGoogleCalendarSync/issues/1307) to download the latest release - and be sure to subscribe to the issue to get notified of new releases.
