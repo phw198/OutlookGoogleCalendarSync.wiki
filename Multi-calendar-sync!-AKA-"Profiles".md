@@ -5,7 +5,7 @@
 :tada: No need to run multiple instances of OGCS
 <br/><br/>
 
-:warning: **Disclaimer:** This is a _significant_ progression with how OGCS works and as such, may cause "teething problems" / unexpected behaviour. Whilst I will do my best to provide support and fixes (after all, I want to get this feature out to everyone in the end!), there is an increased risk of something going wrong.
+:warning: **Disclaimer:** This is a significant progression with how OGCS works and as such, may cause "teething problems" / unexpected behaviour. Whilst I will do my best to provide support and fixes (after all, I want to get this feature out to everyone in the end!), there is an increased risk of something going wrong.
 <br/><br/>
 
 Profiles are therefore being made available to **early adopters**, who are keen to help make this new feature available in an official release.
@@ -19,7 +19,7 @@ Using a version of OGCS before it is released as an official alpha means you acc
 * to assist the developer as appropriate to troubleshoot issues
 * to deploy releases as they are made available
 
-Still want to help? Read on!
+It may sound a bit daunting but your help is really needed! There's only so much testing one person (me the developer) can do and you'll have the satisfaction of knowing you've helped with the development of OGCS!
 
 #### Manually Deploy the Release
 1. Ensure you are running the [latest alpha release](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/Upgrading): ![latest release](https://img.shields.io/github/release/phw198/OutlookGoogleCalendarSync/all.svg)
