@@ -4,8 +4,9 @@
 ## Other FAQ Pages
 - [Why am I getting Outlook security pop-ups?](FAQs---Outlook-Security)
 - [OGCS just crashes with a strange error code / COM errors](FAQs---COM-Errors)  
-- [Is OGCS Free?](Is-OGCS-Free%3F)  
-- [Known Issues](Known-Issues)
+- [Resolving Outlook error messages](Resolving-Outlook-Error-Messages)  
+- [Known Issues](Known-Issues)  
+- [Is OGCS Free?](Is-OGCS-Free%3F)
 
 ## FAQs on this Page
 - [Why isn't it finding any Outlook calendar items?](#why-isnt-it-finding-any-outlook-calendar-items)
