@@ -1,4 +1,4 @@
-To sync multiple calendars within the same Google account, the __Profile__ feature available in from v2.9.3 now makes it easy!
+To sync multiple calendars within the same Google account, the __Profile__ feature available from v2.9.3 now makes it easy!
 
 If you want to sync calendars from different Google accounts, however, you will need to follow the guidance below.
 
