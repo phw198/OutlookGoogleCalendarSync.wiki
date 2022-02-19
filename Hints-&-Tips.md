@@ -1,9 +1,14 @@
 ## Syncing Multiple Calendars
-Although this is not yet available directly within OGCS, it is still [possible to set this up](https://github.com/phw198/OutlookGoogleCalendarSync/issues/165) by running multiple instances of OGCS at the same time, one for each calendar to be synced.
+**From v2.9.3**, OGCS introduced _Profiles_ that allow multiple calendar syncs to be configured within one running instance of OGCS. If you need to sync calendars from more than one Google account, however, read how to [run multiple instances of OGCS](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/Running-Multiple-Instances-of-OGCS).
 
-From v2.7.2, OGCS can be run with additional parameters to specify different settings and logfiles for each instance.
+**From v2.7.6**, OGCS also supports two-way sync between a "common" calendar. For example, `Outlook Workplace 1` ↔️ `Google calendar` ↔️ `Outlook Workplace 2`.
+</font>
 
-From v2.7.6, OGCS also supports two-way sync between a "common" calendar. For example, `Outlook Workplace 1` ↔️ `Google calendar` ↔️ `Outlook Workplace 2`.
+:warning: If you are on an earlier version than v2.7.6, **do not** sync more than one source calendar into the same destination calendar. In these early versions, only the following configurations are supported: 
+
+![image](https://user-images.githubusercontent.com/11843015/37569017-6b6f95d6-2ae5-11e8-8183-ed6dad185b87.png)
+
+**From v2.7.2**, OGCS can be run with additional parameters to [specify different settings and logfiles](https://github.com/phw198/OutlookGoogleCalendarSync/issues/481) for each instance.
 
 ## Fixing a Stubborn Unwanted Deletion with Full Sync
 If you encounter a calendar item that is always flagged for deletion but shouldn't be, it may be possible to resolve this by forcing a full synchronisation.
