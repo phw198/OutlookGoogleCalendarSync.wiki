@@ -10,6 +10,9 @@
 
 **From v2.7.2**, OGCS can be run with additional parameters to [specify different settings and logfiles](https://github.com/phw198/OutlookGoogleCalendarSync/issues/481) for each instance.
 
+## Restoring OGCS Configuration
+If you are setting OGCS up on a new computer, or would like to restore your old settings for some reason, it's as simple as taking the backed up version of your `settings.xml` file and replacing the newly created one. See the [instructions for deleting the configuration](FAQs#how-do-i-wipereset-the-configuration) in order to locate the file you need to replace.
+
 ## Fixing a Stubborn Unwanted Deletion with Full Sync
 If you encounter a calendar item that is always flagged for deletion but shouldn't be, it may be possible to resolve this by forcing a full synchronisation.
 
