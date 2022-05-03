@@ -104,5 +104,20 @@ Private Sub Application_Startup()
         RetVal = ShellExecute(0, "open", ThisOutlookSession.ogcsDirectory & "\" & ThisOutlookSession.ogcsProcessName, _
             ogcsWindowSize_Normal, ThisOutlookSession.ogcsDirectory, 3)
     End If
+
+    Private Sub Application_Quit()
+        Dim oServ As Object
+        Dim cProc As Variant
+        Dim oProc As Object
+
+        Set oServ = GetObject("winmgmts:")
+        Set cProc = oServ.ExecQuery("Select * from Win32_Process")
+
+        For Each oProc In cProc
+            If oProc.Name = "OutlookGoogleCalendarSync.exe" Then
+              oProc.Terminate (0)
+            End If
+        Next
+    End Sub
 End Sub
 ```
