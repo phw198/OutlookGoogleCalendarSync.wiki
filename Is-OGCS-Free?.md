@@ -28,3 +28,5 @@ Don't worry - if this happens, just email me (preferably with the PayPal donatio
 Any donation or subscription is associated with the email address of the Google account with which you are using OGCS to sync your calendar. Therefore, if you reinstall OGCS onto a new computer, as long as you sync to the **same Google account** the ability to hide the splash screen and/or your subscription will retained.
 
 If you are using at least v2.7.6, the Google account being used by OGCS can be found under `Settings` > `Google` > `Connected Account`. If you need to change the Google account OGCS is configured with and still retain the ability to hide the splash screen, please [contact me](https://github.com/phw198) and provide both the old and new email address.
+
+If you still have access to your old computer, you may wish to [migrate your OGCS  configuration](Upgrading#migrating-to-new-computer) too.
