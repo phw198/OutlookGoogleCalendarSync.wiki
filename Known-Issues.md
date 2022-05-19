@@ -10,6 +10,8 @@
 - [Outlook Spam/Junk Mail Interference](#outlook-spamjunk-mail-interference)
 
 ### Why Won't OGCS Upgrade? I Know There's a Later Version Released!
+If the later version has only just been released, it is usually rolled out gradually over the course of a week. If you wish to upgrade more quickly, the setup file can be downloaded from the _Assets_ section under _Releases_ - see the wiki [Upgrading](../Upgrading) section for more details.
+
 If you are running a version of OGCS prior to v2.7.4.0, unfortunately GitHub [made a change](https://github.com/phw198/OutlookGoogleCalendarSync/issues/497) that broke the upgrade mechanism. You will need to [manually download at least v2.7.4](https://phw198.github.io/OutlookGoogleCalendarSync) for the upgrade process to work again.
 
 ### "Page cannot be displayed" After Authorising OGCS To Access My Calendar
