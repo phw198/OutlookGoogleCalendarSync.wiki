@@ -15,6 +15,8 @@ If the later version has only just been released, it is usually rolled out gradu
 If you are running a version of OGCS prior to v2.7.4.0, unfortunately GitHub [made a change](https://github.com/phw198/OutlookGoogleCalendarSync/issues/497) that broke the upgrade mechanism. You will need to [manually download at least v2.7.4](https://phw198.github.io/OutlookGoogleCalendarSync) for the upgrade process to work again.
 
 ### "Page cannot be displayed" After Authorising OGCS To Access My Calendar
+:information_source: Also reported as directing to https://accounts.google.com/info/unknownerror and displaying "An error has occurred! Sorry, an error occurred. Please try again.".
+
 This may happen if you have Google Chrome as your default browser and have previously accessed a website on `https://localhost` - something web developers or people in IT may do. To resolve this, there are several options available:
 * Change the start of the URL from `https://` to `http://`
 * Perform a hard refresh by pressing
