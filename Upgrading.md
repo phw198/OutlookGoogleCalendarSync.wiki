@@ -22,7 +22,10 @@ _For versions of OGCS that have been extracted from the distributed ZIP file to 
 * Copy the folder (eg. `C:\app\OGCS_v282` to `C:\app\OGCS_v283`)
 * Extract the new ZIP file into the new copied folder.
 
-:spiral_notepad: If the status of `Settings` > `Application Behaviour` > `Make application portable` is **un**checked (not the default setting), it is also advisable to copy the `settings.xml` file in `%APPDATA%\Outlook Google Calendar Sync` - eg to `settings-v282.xml`. This will allow for reverting back to the settings associated with `C:\app\OGCS_v282`.
+#### Maintaining / backing up configuration settings
+Check the status of `Settings` > `Application Behaviour` > `Make application portable`
+* If it is **checked**, configuration will be held in the `settings.xml` file in the same directory as the `outlookgooglecalendarsync.exe` file. If the new version was extracted to a new folder, copy the `settings.xml` file from the previous extract location to the new one, in order to continue using the same configuration.
+* If it is **un**checked (not the default setting), configuration will be automatically picked up in the next version. It may be advisable to copy the `settings.xml` file in `%APPDATA%\Outlook Google Calendar Sync` - eg to `settings-v282.xml`. This will allow for reverting back to the settings associated with `C:\app\OGCS_v282`.
 
 ### Migrating to New Computer
 If you are setting up a new computer but would like to retain your OGCS settings, and still have access to the computer that previously had OGCS installed, simply copy the folder `%APPDATA%\Outlook Google Calendar Sync` (copy and paste this into the address bar of Windows Explorer) to the new machine.
