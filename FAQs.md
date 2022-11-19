@@ -11,7 +11,8 @@
 ## FAQs on this Page
 - [Why isn't it finding any Outlook calendar items?](#why-isnt-it-finding-any-outlook-calendar-items)
 - [Why can't I sync more than 1 year past or future?](#why-cant-i-sync-more-than-1-year-past-or-future)
-- [Why the restriction on sync schedule](#why-the-restriction-on-sync-schedule)
+- [Why the restriction on sync schedule?](#why-the-restriction-on-sync-schedule)
+- [Why is Outlook freezing/becoming unresponsive when OGCS syncs?](why-is-outlook-freezingbecoming-unresponsive-when-ogcs-syncs)
 - [What does the "Merge with existing entries" option do?](#what-does-the-merge-with-existing-entries-option-do)
 - [Why am I getting duplicates created?](#why-am-i-getting-duplicates-created)
 - [Why Am I getting undeliverable notifications from Google for recipients \*\*\*@\*\*\*.ogcs](#why-am-i-getting-undeliverable-notifications-from-google-for-recipients-ogcs)
@@ -45,6 +46,16 @@ If you are looking to sync years and years of calendar, then more likely a one o
 As per the [User Guide](https://phw198.github.io/OutlookGoogleCalendarSync/guide/syncoptions#when), scheduled syncs are restricted to a maximum frequency of 15 minutes, or 120 minutes if Push Sync is also enabled. This is to encourage a type of fair usage policy, in which individual users cannot consume a disproportionate amount of the limited quota provided by Google for OGCS.
 
 Given Push Sync triggers an automatic sync within 2 minutes of any calendar change within Outlook, an additional scheduled sync should only be required one or twice a day, if at all.
+
+
+### Why is Outlook freezing/becoming unresponsive when OGCS syncs?
+If you are syncing an Exchange account, the first thing to check is that [Outlook is configured to run in cached mode](https://support.microsoft.com/en-us/office/turn-on-cached-exchange-mode-7885af08-9a60-4ec3-850a-e221c1ed0c1c) - this is the Microsoft recommendation and default option.  
+
+Otherwise, check the date range OGCS is configured to sync - if it contains 100s or 1000s of calendar items, see if reducing the date range helps at all. Remember, if you have very long-running recurring series with lots of exceptions (think a daily meeting that's been running for years and has numerous cancellations or alterations in the time), these are very intensive to process and sync, so it's best practice to avoid such recurring series if at all possible.  
+
+Sometimes, there may be a particular calendar item that is problematic, or your Outlook `.pst` or `.ost` files might have grown too large. An `.ost` file can be [deleted safely](https://learn.microsoft.com/en-us/outlook/troubleshoot/data-files/errors-have-been-detected-in-.ost-file), as it is just an offline cache of your online account and it will automatically rebuild. For a `.pst`, the [Microsoft Inbox Repair tool](https://learn.microsoft.com/en-us/outlook/troubleshoot/data-files/how-to-repair-personal-folder-file) can be run.  
+
+Lastly, you could try increasing the logging level to `FINE` in OGCS settings and running a sync. By examining the log file entries and their timestamps, it may be possible to identify the calendar item that causes a significant delay; manual deletion of this item is very likely to resolve the issue.
 
 
 ### What does the "Merge with existing entries" option do?
