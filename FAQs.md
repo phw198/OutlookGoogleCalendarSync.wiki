@@ -12,7 +12,7 @@
 - [Why isn't it finding any Outlook calendar items?](#why-isnt-it-finding-any-outlook-calendar-items)
 - [Why can't I sync more than 1 year past or future?](#why-cant-i-sync-more-than-1-year-past-or-future)
 - [Why the restriction on sync schedule?](#why-the-restriction-on-sync-schedule)
-- [Why is Outlook freezing/becoming unresponsive when OGCS syncs?](why-is-outlook-freezingbecoming-unresponsive-when-ogcs-syncs)
+- [Why is Outlook freezing/becoming unresponsive when OGCS syncs?](#why-is-outlook-freezingbecoming-unresponsive-when-ogcs-syncs)
 - [What does the "Merge with existing entries" option do?](#what-does-the-merge-with-existing-entries-option-do)
 - [Why am I getting duplicates created?](#why-am-i-getting-duplicates-created)
 - [Why Am I getting undeliverable notifications from Google for recipients \*\*\*@\*\*\*.ogcs](#why-am-i-getting-undeliverable-notifications-from-google-for-recipients-ogcs)
