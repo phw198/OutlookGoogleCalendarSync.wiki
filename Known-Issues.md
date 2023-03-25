@@ -39,8 +39,10 @@ Reason[quotaExceeded](quotaExceeded) Domain[usageLimits](usageLimits)
 
 ### Anti-Virus False Positives
 <div align="center">:star2: <b>As of v2.7.3 OGCS executable files are now code-signed which, over time,<br/>
-will help anti-virus software to trust it and thus render the following information obsolete</b> :star2: </div>
+will help anti-virus software to trust it</b><sup>[1]</sup></b> :star2: </div>
 <br/>
+
+<sup>[1]</sup>However, a new certificate has to be purchased every year, which loses any reputation the previous certificate had built. This means there is a month or so each year of increased false positives whilst the reputation rebuilds on the new certificate. :disappointed: 
 
 Some AV software may falsely report OGCS as a virus. This is likely due to OGCS accessing the Outlook address book to determine the email address of meeting attendees, which is required in order to sync them.
 
