@@ -2,8 +2,12 @@
 
 A lot of work has gone into this project, aiming to cater for many different versions of Outlook and types of usage. If you discover a bug, please help squash it! :beetle: 
 
-1. Make sure you are using the [latest release](../releases) (alpha if available).
-   * Upgrade through OGCS by going to `About > Check For Update`, or by [downloading the latest version directly from the project website](https://phw198.github.io/OutlookGoogleCalendarSync/).
+1. Make sure you are using the [latest](../releases) ![latest release](https://img.shields.io/github/release/phw198/OutlookGoogleCalendarSync/all.svg) (alpha if available) via one of the two options below:
+   * Upgrade through OGCS:
+       * Go to the `About` tab and tick the `Check for Alpha releases` box
+       * Click `Check For Update`
+   * [Download the latest version directly from the project website](https://phw198.github.io/OutlookGoogleCalendarSync/)
+   * Download the `OGCS_Setup.exe` _Assets_ file from the [GitHub releases](../releases) page
 1. [Search existing Issues](../issues) - see if it's already been reported.
    * There may already be a hotfix available.
    * You may be able to add value information to help fix it!
