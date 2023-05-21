@@ -62,9 +62,15 @@ If you have upgraded or downgraded the release of Office (eg from 2013 to 2016 a
 1. Now type `typelib` on your keyboard to navigate to `HKEY_CLASSES_ROOT\TypeLib`.
 1. Click on the `TypeLib` folder and then press `Ctrl`+`F` and search for the other CLSID key which you copied in step 4.
 1. Once you find the CLSID, expand it you will see one or more folders with a [version number](#outlook-version-numbers), eg `9.5`.
-1. Expand each version number folder and all the sub-folders. Click on any `Win32` folder you find, and it will display a file path - using Windows Explorer, check that this file path actually exists. If the file does not exist, delete that `Win32` folder. Note, this folder is related to 32-bit Office and may cause problems if you are now running 64-bit Office.
+1. Expand each version number folder and all the sub-folders. Make sure you [know if you have 32-bit or 64-bit Office].(https://www.howtogeek.com/288001/how-to-find-out-which-version-of-microsoft-office-youre-using/)
+   1. For 32-bit Office, make sure you only have `Win32` folders and remove any `Win64` folders.
+   1. For 64-bit Office, make sure you only have `Win64` folders and remove any `Win32` folders.
+   1. For the correct folder, it will contain a `Default` key with a file path value - using Windows Explorer, check that this file path actually exists. If the file does not exist, delete the folder. 
 
 For example, if `HKEY_CLASSES_ROOT\TypeLib\{00062FFF-0000-0000-C000-000000000046}\9.5\0\Win32` points to `C:\Program Files\Microsoft Office\Office15\MSOUTL.OLB` and that file does not exist, delete the registry key `Win32` folder.
+
+Similarly, for Outlook 2016 64-bit, the configuration should appear as below with a valid path to `MSOUTL.OLB`:
+![image](https://github.com/phw198/OutlookGoogleCalendarSync/assets/11843015/59c6d16d-d606-411b-a8f8-ad4144325a6a)
 
 ### General Registry Fixes
 Finally, if you did not find any invalid registry keys, try each step in the [registry fixes](https://github.com/phw198/OutlookGoogleCalendarSync/wiki/FAQs---COM-Errors#registry-fixes) section below.
