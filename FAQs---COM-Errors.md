@@ -62,7 +62,7 @@ If you have upgraded or downgraded the release of Office (eg from 2013 to 2016 a
 1. Now type `typelib` on your keyboard to navigate to `HKEY_CLASSES_ROOT\TypeLib`.
 1. Click on the `TypeLib` folder and then press `Ctrl`+`F` and search for the other CLSID key which you copied in step 4.
 1. Once you find the CLSID, expand it you will see one or more folders with a [version number](#outlook-version-numbers), eg `9.5`.
-1. Expand each version number folder and all the sub-folders. Make sure you [know if you have 32-bit or 64-bit Office].(https://www.howtogeek.com/288001/how-to-find-out-which-version-of-microsoft-office-youre-using/)
+1. Expand each version number folder and all the sub-folders. Make sure you [know if you have 32-bit or 64-bit Office](https://www.howtogeek.com/288001/how-to-find-out-which-version-of-microsoft-office-youre-using/).
    1. For 32-bit Office, make sure you only have `Win32` folders and remove any `Win64` folders.
    1. For 64-bit Office, make sure you only have `Win64` folders and remove any `Win32` folders.
    1. For the correct folder, it will contain a `Default` key with a file path value - using Windows Explorer, check that this file path actually exists. If the file does not exist, delete the folder. 
