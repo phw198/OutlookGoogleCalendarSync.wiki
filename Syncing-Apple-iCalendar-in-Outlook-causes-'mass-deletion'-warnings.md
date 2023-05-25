@@ -1,5 +1,3 @@
-# Syncing Apple iCalendar in Outlook causes 'mass deletion' warnings
-
 When Outlook is connected to an Apple iCalendar, OGCS may warn that all Google events will be deleted and then recreated<sup>1</sup>. If this happens upon every sync, there are a couple of workarounds as described below.
 
 ## Turn on two-way sync
