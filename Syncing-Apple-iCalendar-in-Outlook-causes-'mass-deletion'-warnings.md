@@ -17,6 +17,7 @@ Where two-way sync is not possible, OGCS can be made to perform "simple matching
 1. Save and close the text editor
 1. Start OGCS and sync!
 
+:spiral_notepad: Note: Simple matching will only be in effect for Outlook to Google syncing.
 
 <sup>1</sup> Technically, this is because Outlook calendar items have an immutable ID to identify them...but Apple in its infinite wisdom, changes the ID every time a calendar appointment is accessed :roll_eyes: This prevents OGCS from being able to match up synced calendar items, instead having to delete and recreate them all.
 
