@@ -1,5 +1,17 @@
 # Limitations
 
+* [Moving Outlook Calendar Items](#moving-outlook-calendar-items)
+  * [Outlook Click-and-Drag Can Suffer Delayed Sync](#outlook-click-and-drag-can-suffer-delayed-sync)
+  * [Calendar Items Moving Through Sync Window Bounds](#calendar-items-moving-through-sync-window-bounds)
+    * [Manually moving an appointment you own](#manually-moving-an-appointment-you-own)
+      * [Outlook Appointments](#outlook-appointments)
+      * [Google Events](#google-events)
+    * [Past recurring meeting instance rescheduled, then cancelled by organiser](#past-recurring-meeting-instance-rescheduled-then-cancelled-by-organiser)
+  * [2-Way Sync](#2-way-sync)
+    * [Outlook Appointment Copy & Paste](#outlook-appointment-copy--paste)
+  * ["Focus Time" Created by Insights/Cortana](#focus-time-created-by-insightscortana)
+
+
 ## Moving Outlook Calendar Items
 There are various things to be aware of when changing the time of existing calendar items.
 
