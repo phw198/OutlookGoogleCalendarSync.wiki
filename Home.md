@@ -9,7 +9,9 @@
 1. [FAQs / Known Issues](FAQs)
    1. [Outlook Security Pop-up](FAQs---Outlook-Security)
    1. [COM Errors](FAQs---COM-Errors)
-1. [Reporting Problems](Reporting-Problems)
+1. Get Involved
+   1. [Reporting Problems](Reporting-Problems)
+   1. Submit [Ideas & New Feature Requests](../issues/new/choose)
 1. [Release Notes](../blob/master/docs/Release%20Notes.md)
 1. [Uninstalling](Uninstall)
 
