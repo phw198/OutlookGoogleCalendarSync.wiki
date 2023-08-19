@@ -14,6 +14,8 @@
 If you are setting OGCS up on a new computer, or would like to restore your old settings for some reason, it's as simple as taking the backed up version of your `settings.xml` file and replacing the newly created one. See the [instructions for deleting the configuration](FAQs#how-do-i-wipereset-the-configuration) in order to locate the file you need to replace.
 
 ## Fixing a Stubborn Unwanted Deletion with Full Sync
+:construction: Aug-2023: A hotfix is available for testing on [Issue 1691](https://github.com/phw198/OutlookGoogleCalendarSync/issues/1691#issuecomment-1685078241) that may provide a simpler solution.
+
 If you encounter a calendar item that is always flagged for deletion but shouldn't be, it may be possible to resolve this by forcing a full synchronisation.
 
 The following example is for a problematic Google item:
