@@ -43,7 +43,7 @@ Note, the `Start on startup` option will only work for a single instance of OGCS
 1. Name it, eg `startOGCS.bat` - :warning: make sure it ends in `.bat` and not `.txt`
 1. `Right-click` the new file and `Edit`
 1. Paste in the commands to start your various OGCS instances, eg as per the final commands in the previous section.
-    1. To have each instance of OGCS run in parallel, prefix each line with `start `
+    1. To have each instance of OGCS run in parallel, prefix each line with `start "" ` - note the empty double quotes.
 1. Save the file and close Notepad 
 
 #### Windows Registry
