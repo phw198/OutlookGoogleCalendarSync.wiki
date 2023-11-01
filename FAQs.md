@@ -13,6 +13,7 @@
 - [Why can't I sync more than 1 year past or future?](#why-cant-i-sync-more-than-1-year-past-or-future)
 - [Why the restriction on sync schedule?](#why-the-restriction-on-sync-schedule)
 - [Why is Outlook freezing/becoming unresponsive when OGCS syncs?](#why-is-outlook-freezingbecoming-unresponsive-when-ogcs-syncs)
+    - [Repairing a corrupted Outlook data file](#repairing-a-corrupted-outlook-data-file)
 - [What does the "Merge with existing entries" option do?](#what-does-the-merge-with-existing-entries-option-do)
 - [Why am I getting duplicates created?](#why-am-i-getting-duplicates-created)
 - [Why Am I getting undeliverable notifications from Google for recipients \*\*\*@\*\*\*.ogcs](#why-am-i-getting-undeliverable-notifications-from-google-for-recipients-ogcs)
@@ -53,8 +54,10 @@ If you are syncing an Exchange account, the first thing to check is that [Outloo
 
 Otherwise, check the date range OGCS is configured to sync - if it contains 100s or 1000s of calendar items, see if reducing the date range helps at all. Remember, if you have very long-running recurring series with lots of exceptions (think a daily meeting that's been running for years and has numerous cancellations or alterations in the time), these are very intensive to process and sync, so it's best practice to avoid such recurring series if at all possible.  
 
+#### Repairing a corrupted Outlook data file
 Sometimes, there may be a particular calendar item that is problematic, or your Outlook `.pst` or `.ost` files might have grown too large. An `.ost` file can be [deleted safely](https://learn.microsoft.com/en-us/outlook/troubleshoot/data-files/errors-have-been-detected-in-.ost-file), as it is just an offline cache of your online account and it will automatically rebuild. For a `.pst`, the [Microsoft Inbox Repair tool](https://learn.microsoft.com/en-us/outlook/troubleshoot/data-files/how-to-repair-personal-folder-file) can be run.  
 
+#### Examine the OGCS log file
 Lastly, you could try increasing the logging level to `FINE` in OGCS settings and running a sync. By examining the log file entries and their timestamps, it may be possible to identify the calendar item that causes a significant delay; manual deletion of this item is very likely to resolve the issue.
 
 
