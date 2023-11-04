@@ -14,15 +14,19 @@
 If you are setting OGCS up on a new computer, or would like to restore your old settings for some reason, it's as simple as taking the backed up version of your `settings.xml` file and replacing the newly created one. See the [instructions for deleting the configuration](FAQs#how-do-i-wipereset-the-configuration) in order to locate the file you need to replace.
 
 ## Fixing a Stubborn Unwanted Deletion with Full Sync
-:construction: Aug-2023: A hotfix is available for testing on [Issue 1691](https://github.com/phw198/OutlookGoogleCalendarSync/issues/1691#issuecomment-1685078241) that may provide a simpler solution.
 
-If you encounter a calendar item that is always flagged for deletion but shouldn't be, it may be possible to resolve this by forcing a full synchronisation.
+Sometimes during a two-way sync, a calendar item might always get flagged for deletion when it shouldn't.
 
-The following example is for a problematic Google item:
+:information_source: Aug-2023: As of v2.10.2, when declining the deletion of such an item, it will re-sync it instead.
+
+On earlier versions, or for a more manual resolution, it may be possible to resolve this by forcing a full one-way synchronisation.
+
+The following example is for an unwanted Outlook deletion:
 1. If you have two-way sync configuration, once you're sure Google has no further changes that need syncing to Outlook, set OGCS to one-way sync: Outlook to Google.
 1. Force a full sync by pressing and holding the `Shift` key while clicking the `Sync` button
+1. The item flagged for deletion should sync to Google
 1. Set OGCS back to two-way sync, if necessary
-1. Perform a normal (differential) sync by just clicking `Sync` and confirm if the problem has been resolved
+1. Perform a normal (differential) sync by just clicking `Sync` and confirm the undesired deletion prompt no longer occurs
 
 ### Removing All OGCS Metadata From Your Calendars
 :warning: This is a much more drastic measure than the above. It may, however, help resolve odd/unexplained sync behaviour - but **this is an advanced process** and likely should not be attempted unless suggested by the project owner [in an Issue](https://github.com/phw198/OutlookGoogleCalendarSync/issues).
