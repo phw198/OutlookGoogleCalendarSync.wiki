@@ -74,7 +74,7 @@ If you are wanting to use the portable zip release, either double-click the `Win
 1. Now run OGCS by double clicking the executable.
 
 ### Old Events Not Observing Daylight Saving
-As per [Issue 239](https://outlookgooglecalendarsync.codeplex.com/workitem/239), it appears [Outlook may not recalculate the new time properly](https://support.microsoft.com/en-us/kb/931667). In this case, you need to re-open the problematic appointment(s), change the start time, change it back and then save it.
+As per issue [239](https://outlookgooglecalendarsync.codeplex.com/workitem/239), [1728](https://github.com/phw198/OutlookGoogleCalendarSync/issues/1728), Outlook [may not recalculate the new time properly](https://support.microsoft.com/en-us/kb/931667). In this case, you need to re-open the problematic appointment(s), change the start time, change it back and then save it. This should force Microsoft to recalculate the time, accounting for DST, local to you.
 
 ### Outlook Spam/Junk Mail Interference
 As per [Issue 1072](https://github.com/phw198/OutlookGoogleCalendarSync/issues/1072), holding a programmatic connection open with Outlook appears to interfere with its spam mechanism and the notification messages that display above suspect messages. To workaround this, a hidden option is available with OGCS, forcing it to disconnect from Outlook inbetween syncs:
