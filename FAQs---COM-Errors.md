@@ -69,7 +69,7 @@ If you have upgraded or downgraded the release of Office (eg from 2013 to 2016 a
 
 For example, if `HKEY_CLASSES_ROOT\TypeLib\{00062FFF-0000-0000-C000-000000000046}\9.5\0\Win32` points to `C:\Program Files\Microsoft Office\Office15\MSOUTL.OLB` and that file does not exist, delete the registry key `Win32` folder.
 
-Similarly, for Outlook 2016 64-bit, the configuration should appear as below with a valid path to `MSOUTL.OLB`:
+Similarly, for Outlook 2016 64-bit, the configuration should appear as below with a valid path to `MSOUTL.OLB`:  
 ![image](https://github.com/phw198/OutlookGoogleCalendarSync/assets/11843015/59c6d16d-d606-411b-a8f8-ad4144325a6a)
 
 ### General Registry Fixes
