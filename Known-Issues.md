@@ -2,10 +2,12 @@
 |:--- 
 
 - [Why Won't OGCS Upgrade? I Know There's a Later Version Released!](#why-wont-ogcs-upgrade-i-know-theres-a-later-version-released)
+   - [ZIP Version Won't Detect Recent Release](#zip-version-wont-detect-recent-release)
 - ["Page cannot be displayed" After Authorising OGCS To Access My Calendar](#page-cannot-be-displayed-after-authorising-ogcs-to-access-my-calendar)
 - [Usage Limits Exceeded](#usage-limits-exceeded)
 - [Anti-Virus False Positives](#anti-virus-false-positives)
-- [Windows Defender SmartScreen Protected Your PC](#windows-defender-smartscreen-protected-your-pc)
+   - [Cyclic Redundancy Checks - AKA "CRCs"](#cyclic-redundancy-checks---aka-crcs)
+   - [Windows Defender SmartScreen Protected Your PC](#windows-defender-smartscreen-protected-your-pc)
 - [Old Events Not Observing Daylight Saving](#old-events-not-observing-daylight-saving)
 - [Outlook Spam/Junk Mail Interference](#outlook-spamjunk-mail-interference)
 
@@ -13,6 +15,9 @@
 If the later version has only just been released, it is usually rolled out gradually over the course of a week. If you wish to upgrade more quickly, the setup file can be downloaded manually - see the wiki [Upgrading](Upgrading) section for more details.
 
 If you are running a version of OGCS prior to v2.7.4.0, unfortunately GitHub [made a change](https://github.com/phw198/OutlookGoogleCalendarSync/issues/497) that broke the upgrade mechanism. You will need to [manually download at least v2.7.4](https://phw198.github.io/OutlookGoogleCalendarSync) for the upgrade process to work again.
+
+#### ZIP Version Won't Detect Recent Release
+GitHub made a [further breaking change](https://github.com/phw198/OutlookGoogleCalendarSync/issues/1711) (this doesn't affect the installed version of OGCS), that means a manual upgrade to at least v2.10.2 will be required for the release detection to work again.
 
 ### "Page cannot be displayed" After Authorising OGCS To Access My Calendar
 :information_source: Also reported as directing to https://accounts.google.com/info/unknownerror and displaying "An error has occurred! Sorry, an error occurred. Please try again.".
@@ -55,8 +60,17 @@ False positive reporting links for some well known AV vendors:-
 * [F-Secure](https://www.f-secure.com/en/web/labs_global/submit-a-sample)
 * [Kapersky](https://virusdesk.kaspersky.com/)
 * [McAfee](https://kc.mcafee.com/corporate/index?page=content&id=KB85567)
+* [Microsoft Defender](https://www.microsoft.com/wdsi/filesubmission/)
 * [Norton](https://submit.norton.com/) - then click "Incorrectly Detected by Norton"
-* [Symantec](https://symsubmit.symantec.com/#fp_tab) - then click "Incorrectly Detected by Symantec"
+* [Symantec](https://symsubmit.symantec.com/#fp_tab) - then click "Clean Software Incorrectly Detected"
+
+#### Cyclic Redundancy Checks - AKA "CRCs"
+These are numbers unique to a file and can help prove that a file has not been tampered with since originally published. To confirm what has been downloaded has the same number:-
+* Locate the file, eg `OGCS_Setup.exe` in Windows Explorer
+* Right click the file and select `CRC SHA > CRC-32`
+* To check an executable within a ZIP file
+   * Open the ZIP file in Windows Explorer (don't extract it)
+   * Right click the file and select `Properties` to view the CRC-32
 
 #### Windows Defender SmartScreen Protected Your PC
 ![](https://user-images.githubusercontent.com/36067896/35723935-50ae0db0-07fc-11e8-9b61-4cde3e0b784e.png)
