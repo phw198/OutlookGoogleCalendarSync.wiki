@@ -3,10 +3,15 @@
 
 Unfortunately, these normally signify a problem with your local install of Microsoft Office (not OGCS) and often require some level of re-installation or registry fix. :unamused:
 
-Here we've tried to collate some of the common fixes. 
+### Try OGCS v3.0
+
+[Version 3 of OGCS](https://github.com/phw198/OutlookGoogleCalendarSync/discussions/1888) does not require an Outlook client at all. It's still being developed, but is unaffected by COM errors.
+
+Otherwise, I've tried to collate some of the common fixes for Outlook COM related error below. 
 
 ### Office Repair
 For starters, it's a good idea to [perform an Office Repair](https://support.microsoft.com/en-us/office/repair-an-office-application-7821d4b6-7c1d-4205-aa0e-a6b40c5bb88b) and see if that improves things.
+
 
 ### Notes
 :information_source: For any registry fixes, the CLSID for Outlook is `{0006F03A-0000-0000-C000-000000000046}`
@@ -78,13 +83,20 @@ Finally, if you did not find any invalid registry keys, try each step in the [re
 ## 0x80040154 - REGDB_E_CLASSNOTREG
 > Class not registered.
 
-Assuming you do actually have Outlook installed on the machine you are running OGCS from(!), then it would seem Outlook is not registered properly.
+### "New Outlook" Client or No Outlook Client Installed
+For those having "[upgraded](https://www.windowscentral.com/software-apps/windows-11/even-microsofts-ai-says-the-new-outlook-is-worse-than-mail-and-calendar-on-windows-11)" to the New Outlook, a new version of OGCS is being developed that does not require the Outlook client.  
+Take a look at early [releases of this version](https://github.com/phw198/OutlookGoogleCalendarSync/discussions/1888).
+
+### Outlook Client Installed
+Assuming you do actually have Outlook installed on the machine you are running OGCS from, then it would seem Outlook install is not registered properly.
 
 📌 A verified fix has not been reported (aside from uninstalling Office and reinstalling) by affected users, so please do [report back](https://github.com/phw198/OutlookGoogleCalendarSync/issues/new) if the below makes any difference or you find another solution.
 1. Open a cmd window as Administrator (right-click, run-as)
 1. `cd c:\windows\Microsoft.NET\Framework64\v2.0.50727`
 1. `regasm <path-to-OGCS>\Microsoft.Office.Interop.Outlook.DLL`  
 eg `regasm %LOCALAPPDATA%\OutlookGoogleCalendarSync\app-2.8.0-beta\Microsoft.Office.Interop.Outlook.DLL`
+
+Alternatively, try the new [OGCS release that does not require the Outlook client](https://github.com/phw198/OutlookGoogleCalendarSync/discussions/1888).
 
 ## 0x80040155 - Interface not Registered
 This can be a particularly nasty problem. Follow through the steps:  
