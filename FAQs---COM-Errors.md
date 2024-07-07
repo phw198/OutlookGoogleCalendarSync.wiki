@@ -84,7 +84,7 @@ Finally, if you did not find any invalid registry keys, try each step in the [re
 > Class not registered.
 
 ### "New Outlook" Client or No Outlook Client Installed
-For those having "[upgraded](https://www.windowscentral.com/software-apps/windows-11/even-microsofts-ai-says-the-new-outlook-is-worse-than-mail-and-calendar-on-windows-11)" to the New Outlook, a new version of OGCS is being developed that does not require the Outlook client.  
+For those having "[upgraded](https://www.windowscentral.com/software-apps/windows-11/even-microsofts-ai-says-the-new-outlook-is-worse-than-mail-and-calendar-on-windows-11)" to the New Outlook, or don't have the Outlook client installed at all, a new version of OGCS is being developed that does not require the Outlook client.  
 Take a look at early [releases of this version](https://github.com/phw198/OutlookGoogleCalendarSync/discussions/1888).
 
 ### Outlook Client Installed
