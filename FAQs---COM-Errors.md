@@ -7,7 +7,7 @@ Unfortunately, these normally signify a problem with your local install of Micro
 
 [Version 3 of OGCS](https://github.com/phw198/OutlookGoogleCalendarSync/discussions/1888) does not require an Outlook client at all. It's still being developed, but is unaffected by COM errors.
 
-Otherwise, I've tried to collate some of the common fixes for Outlook COM related error below. 
+Otherwise, I've tried to collate some of the common fixes for Outlook COM related errors below. 
 
 ### Office Repair
 For starters, it's a good idea to [perform an Office Repair](https://support.microsoft.com/en-us/office/repair-an-office-application-7821d4b6-7c1d-4205-aa0e-a6b40c5bb88b) and see if that improves things.
