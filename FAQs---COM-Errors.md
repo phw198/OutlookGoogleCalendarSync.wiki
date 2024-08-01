@@ -52,7 +52,9 @@ If you are in a corporate Exchange environment and have recently changed your ne
 This may happen if you have uninstalled Outlook 2013 and reinstalled an older version, or installed Lync 2013 alongside Outlook 2010. These types of situation [require registry fixes](#registry-fixes). One user reported needing to delete the registry keys and reinstall Office.
 
 ## 0x8002802B - TYPE_E_ELEMENTNOTFOUND
-This is likely due to a recent upgrade of Office. Try rebooting and then a [repair of Office](#office-repair). If still no luck, see if any other previously affected users on [Issue #999](https://github.com/phw198/OutlookGoogleCalendarSync/issues/999) can help or troubleshoot further.
+This is most likely due to a recent upgrade of Office. Try rebooting and then a [repair of Office](#office-repair). If that doesn't work and OGCS was working beforehand, reverting to a [system restore point](https://support.microsoft.com/en-gb/windows/use-system-restore-a5ae3ed9-07c4-fd56-45ee-096777ecd14e) before the Office upgrade may help - but if Office fails to upgrade itself properly again, you may find yourself with same problem again!
+
+If still no luck, see if any other previously affected users on [Issue #999](https://github.com/phw198/OutlookGoogleCalendarSync/issues/999) can help or troubleshoot further.
 
 ## 0x80029C4A - TYPE__E__CANTLOADLIBRARY
 This is likely due to a recent install, upgrade/patch or downgrade of Office. Try rebooting, a [repair of Office](#office-repair) and if still no luck, the following registry checks. 
