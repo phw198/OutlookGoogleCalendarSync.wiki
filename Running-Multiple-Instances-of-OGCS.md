@@ -1,6 +1,8 @@
-To sync multiple calendars within the same Google account, the __Profile__ feature available from v2.9.3 now makes it easy!
+To sync multiple calendars within the same Google account, the _Profile_ feature available from v2.9.3 now makes it easy!
 
-If you want to sync calendars from different Google accounts, however, you will need to follow the guidance below.
+_Profiles_ also mean that you could [share calendar(s) from other Google accounts](https://support.google.com/calendar/answer/37082?hl=en#zippy=%2Cexample-how-to-share-your-calendar) to the account OGCS is already synchronising with - and then it's no more complicated than adding a new _Profile_ and selecting the newly shared calendar.
+
+However, if sharing them is not an option and you want to sync calendars from different Google accounts directly, you will need to follow the guidance below.
 
 ## Start OGCS with Command Line Parameters
 From v2.7.2, the same install of OGCS can be run multiple times with different configurations. See [Issue #481](https://github.com/phw198/OutlookGoogleCalendarSync/issues/481) for further details.
