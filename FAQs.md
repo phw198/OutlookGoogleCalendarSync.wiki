@@ -102,6 +102,9 @@ If you wish to reset your configuration, so you can start the application as tho
 1. In the Windows Explorer window, select the `settings.xml` file and delete or rename it.
 1. Restart OGCS
 
+If OGCS won't start, or to go to the settings folder directly, open Windows Explorer:-
+* for installed OGCS, enter `%APPDATA%\Outlook Google Calendar Sync` directly into Windows Explorer address bar
+* for portable OGCS, navigate to the folder you deployed the software to
 
 ### Why Does OGCS Need to Run on a PC?
 
