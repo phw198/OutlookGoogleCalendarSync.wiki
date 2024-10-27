@@ -75,7 +75,7 @@ Note, if you have `Merge with existing entries` checked, then only items that yo
 
 #### Duplicates due to colour/category exclusion
 
-Excluding calendar items through Google colour or Outlook category filters can cause unexpected sync behaviour, especially for bi-directional sync where the consequences may not be too obvious.
+Excluding calendar items through Google colour or Outlook category filters can cause unexpected sync behaviour, especially for bi-directional sync where the consequences may not be obvious.
 
 Firstly, if any items have been deleted that should not have been, recover them from the [Google "Bin"](https://calendar.google.com/calendar/u/0/r/trash) or [Outlook "Deleted Items"](https://support.microsoft.com/en-gb/office/recover-and-restore-deleted-items-in-outlook-49e81f3c-c8f4-4426-a0b9-c0fd751d48ce#picktab=classic_outlook) folder as required.
 
@@ -84,6 +84,7 @@ To automatically remove duplicate items, the following example is for Outlook be
 1. Turn off scheduled syncs, to avoid one firing in the middle of re-configuring settings.
     1. Go to `Settings` > `How` > `Sync Interval` and set to `0`
 1. Set the direction of sync to one-way, selecting the source calendar as the one without duplicates - ie Outlook -> Google.
+    1. If both calendars have duplicates, manually delete them from the source calendar
 1. Bring the Google items back in scope by removing the colour exclusion the duplicates have (e.g. default calendar colour)
 1. Ensure `Disable deletion` is unchecked and, optionally, uncheck `Confirm deletions`
 1. Run a sync and see the duplicate Google items get removed
