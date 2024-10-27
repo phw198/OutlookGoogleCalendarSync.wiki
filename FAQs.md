@@ -16,6 +16,7 @@
     - [Repairing a corrupted Outlook data file](#repairing-a-corrupted-outlook-data-file)
 - [What does the "Merge with existing entries" option do?](#what-does-the-merge-with-existing-entries-option-do)
 - [Why am I getting duplicates created?](#why-am-i-getting-duplicates-created)
+    - [Duplicates due to colour/category exclusion](#duplicates-due-to-colourcategory-exclusion)
 - [Why Am I getting undeliverable notifications from Google for recipients \*\*\*@\*\*\*.ogcs](#why-am-i-getting-undeliverable-notifications-from-google-for-recipients-ogcs)
 - [Why are my meeting attendees getting notified of updates to Events in Google?!](#why-are-my-meeting-attendees-getting-notified-of-updates-to-events-in-google)
 - [Why am I the meeting organiser for all events?](#why-am-i-the-meeting-organiser-for-all-events)
@@ -68,8 +69,27 @@ However, it's recommended to sync to a dedicated calendar (contains no other ite
 
 
 ### Why am I getting duplicates created?
-This may be because you have migrated from a different tool to this one, or used an earlier version of it which had a known issue with recurrent events. Please ensure you have `Disable deletions` **un**checked.
-If you have `Merge with existing entries` checked, then only items that you have deleted in the source calendar (eg Outlook) will be deleted in the target calendar (e.g. Google).
+The simplest answer my be that `Disable deletions` is checked, and the duplicates would have otherwise been deleted. Uncheck `Disable deletions` and optionally check `Confirm deletions` to manually confirm each deletion.
+
+Note, if you have `Merge with existing entries` checked, then only items that you have deleted in the source calendar (e.g. Outlook) will be deleted in the target calendar (e.g. Google).
+
+#### Duplicates due to colour/category exclusion
+
+Excluding calendar items through Google colour or Outlook category filters can cause unexpected sync behaviour, especially for bi-directional sync where the consequences may not be too obvious.
+
+Firstly, if any items have been deleted that should not have been, recover them from the [Google "Bin"](https://calendar.google.com/calendar/u/0/r/trash) or [Outlook "Deleted Items"](https://support.microsoft.com/en-gb/office/recover-and-restore-deleted-items-in-outlook-49e81f3c-c8f4-4426-a0b9-c0fd751d48ce#picktab=classic_outlook) folder as required.
+
+To automatically remove duplicate items, the following example is for Outlook being the source "master" calendar and Google having the duplicates due to colour exclusion:-
+
+1. Turn off scheduled syncs, to avoid one firing in the middle of re-configuring settings.
+    1. Go to `Settings` > `How` > `Sync Interval` and set to `0`
+1. Set the direction of sync to one-way, selecting the source calendar as the one without duplicates - ie Outlook -> Google.
+1. Bring the Google items back in scope by removing the colour exclusion the duplicates have (e.g. default calendar colour)
+1. Ensure `Disable deletion` is unchecked and, optionally, uncheck `Confirm deletions`
+1. Run a sync and see the duplicate Google items get removed
+
+💡 When reinstating two-way sync and excluding colours or categories, it is very likely the correct configuration is to **not** check "Delete synced items if excluded".
+
 
 
 ### Why am I getting undeliverable notifications from Google for recipients \*\*\*@\*\*\*.ogcs?
