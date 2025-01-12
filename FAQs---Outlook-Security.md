@@ -6,8 +6,11 @@
 :star2: If you have OGCS set to start on system startup, and have already followed the configuration advice below, try adding a delay (eg. 300 seconds) - it seems it can take a while for Outlook to work out if it has the latest virus definitions or not.
 
 ## Why am I getting Outlook security pop-ups?
-<img src="https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/images/wiki/oom_security_popup.png" align="right"/>
+<img src="https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/images/wiki/oom_security_popup.png" align="right" alt="A program is trying to access email address information stored in Outlook. If this is unexpected, click Deny and verify your antivirus software is up-to-date. For more information about email safety and how you might be able to avoid getting this warning, click Help. Allow access for 1 minute."/>
 This is a built-in Microsoft feature for Outlook to try and prevent against malware programmatically accessing your Outlook application, address book or contacts.
+<br/><br/>  
+
+When OGCS is interrupted due to this popup, you may also see a notification that says "Your Outlook security settings may not be optimal". When clicked, this wiki page should be displayed (except for [bug #1870](https://github.com/phw198/OutlookGoogleCalendarSync/issues/1870#issuecomment-2153207698)).
 
 ### How can I stop it happening?
 
