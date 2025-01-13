@@ -3,6 +3,7 @@
 
 ## Other FAQ Pages
 - [Why am I getting Outlook security pop-ups?](FAQs---Outlook-Security)
+    - As per notification "Your Outlook security settings may not be optimal"
 - [OGCS just crashes with a strange error code / COM errors](FAQs---COM-Errors)  
 - [Resolving Outlook error messages](Resolving-Outlook-Error-Messages)  
 - [Known Issues](Known-Issues)  
