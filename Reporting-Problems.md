@@ -26,12 +26,14 @@ Create a [new Bug Report](../issues/new/choose) Issue. Describe the problem, inc
 :warning: Don't upload the `settings.xml` file unless requested, and definitely **don't** upload `Google.Apis.Auth.OAuth2.Responses.TokenResponse-user` - this is your private key to update your Google account.
     
 ## Locating Your OGcalsync.log File
->Note: The `OGcalsync.log` file will have details of your calendar items and other attributes, depending on the logging level set.
+If OGCS can be opened, go to `Settings > Application Behaviour > Logging > Open Log`.  
 
-If OGCS can be opened, go to `Settings > Application Behaviour > Open Log`.  
 Otherwise open Windows Explorer and in the address bar enter `%APPDATA%\Outlook Google Calendar Sync`.  
 ![](https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/images/wiki/win_explorer_log.png)  
 :spiral_notepad: If you're running in *portable* mode, then navigate to wherever you are running OGCS from.
+
+>Note: The `OGcalsync.log` file will have details of your calendar items and other attributes, depending on the logging level set.  
+>There is an option to "Anonymise calendar subjects" in logs going forward, but please only turn this on if you feel it really necessary as it makes reading the log files a lot more arduous.
 
 ## Posting Your OGcalsync.log File
 ### Create a Gist :+1:
