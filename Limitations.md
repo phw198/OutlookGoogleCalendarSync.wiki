@@ -36,9 +36,11 @@ Unfortunately, there is no way to detect moved items in Google. A workaround may
 
 #### Past recurring meeting instance rescheduled, then cancelled by organiser
 
-Consider a recurring meeting to which you have been invited, but an instance in the past has been rescheduled to the future. If the rescheduled item is outside of your synced date range but the new date inside, the rescheduled item _will_ be synced. However, if it is subsequently cancelled, due to limitations within Outlook the deletion will _not_ be synced. 
+Consider a recurring meeting to which you have been invited, but an instance in the past has been rescheduled to a later date. If the recurring series still spans the synced date range, but an occurrence is currently outside of that date range and it is rescheduled with a new date inside, the rescheduled item _will_ be synced. However, if it is subsequently cancelled, due to limitations within Outlook the deletion will _not_ be synced. 
 
-The workaround is to increase the past number of days being synced by OGCS, in order that the original date of such cancellations are still within the synced date range.
+Similarly, if the recurring series ends before the start of the synced date range, and an occurrence is moved to within the date range, this change will not be synced at all.
+
+The workaround in both scenarios is to increase the past number of days being synced by OGCS, in order that the _original_ date of such cancellations are still within the synced date range.
 
 ### 2-Way Sync
 
