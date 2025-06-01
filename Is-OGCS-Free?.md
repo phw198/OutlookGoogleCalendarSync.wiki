@@ -16,14 +16,17 @@ Since v2.7.6, the Google account currently being used by OGCS can be found under
 If you are on at least v2.9.2, the next time you start OGCS and sync, a pop-up will ask if you wish to hide the splash screen; otherwise the email will contain the below instructions on how configure it:
 * Restart OGCS whenever is convenient (don't worry if the 'Hide Splash Screen' option doesn't work just yet).
 * Run a manual sync by clicking the 'Sync' button.
-* Go to the 'Settings' tab and 'Application Behaviour'.
+* A popup should appear asking if you would like to hide the splash screen.
+* If it doesn't, go to the 'Settings' tab and 'Application Behaviour'.
 * Check 'Hide splash screen' and click 'Save'
 * The next time OGCS is started...no splash screen!
 
 If you need to change the Google account OGCS is configured with and still retain the ability to hide the splash screen, please [contact me](https://github.com/phw198) and provide both the old and new email address.
 
 ## I've Seen There is a Subscription Option Too?
-This is distinct from donations and is related to the limited daily quota offered by Google for programmatically accessing Google calendars. Users of OGCS all share a pooled quota, and as such, dependant on usage as a whole, it can be exhausted before the day is through and the next day's quota is available (at 08:00 UTC).
+This is distinct from donations and is related to the limited quota offered by Google for programmatically accessing Google calendars. Users of OGCS all share a pooled quota, and as such, dependant on usage as a whole, it can be exhausted and temporarily prevents the application from working. 
+
+Originally, Google primarily operated a daily quota, resetting at midnight U.S. Mountain Time (08:00 GMT) but this unfairly disadvantaged users in earlier time zones such as Europeans starting their working day towards the end of the day's quota. More recently, Google has implemented rate limiting, which caps the number of calls made each minute by OGCS - remember this is across the entire user base.
 
 For £12 per year, it is possible to be assigned into a different quota that won't be exhausted. Again synchronisation features are not affected, it is simply about quota usage which I cannot directly control. The option to subscribe will only become available to those who have been affected by the quota being exhausted.
 
