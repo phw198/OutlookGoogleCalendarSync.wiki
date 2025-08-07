@@ -21,6 +21,8 @@ If you are on at least v2.9.2, the next time you start OGCS and sync, a pop-up w
 * Check 'Hide splash screen' and click 'Save'
 * The next time OGCS is started...no splash screen!
 
+### Can I Change the Google Account OGCS is Using, But Retain Benefits of Donating?
+
 If you need to change the Google account OGCS is configured with and still retain the ability to hide the splash screen, please [contact me](https://github.com/phw198) and provide both the old and new email address.
 
 ## I've Seen There is a Subscription Option Too?
