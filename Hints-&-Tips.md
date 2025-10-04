@@ -107,23 +107,23 @@ Private Sub Application_Startup()
         Const ogcsWindowSize_MinimisedActiveWindowRemains = 7
         Const ogcsWindowSize_DefaultState = 10
         
-        RetVal = ShellExecute(0, "open", ThisOutlookSession.ogcsDirectory & "\" & ThisOutlookSession.ogcsProcessName, _
-            ogcsWindowSize_Normal, ThisOutlookSession.ogcsDirectory, 3)
+        RetVal = ShellExecute(0, "open", ThisOutlookSession.ogcsDirectory & "\" & ThisOutlookSession.ogcsExecutable, _
+            vbNullString, ThisOutlookSession.ogcsDirectory, ogcsWindowSize_Normal)
     End If
+End Sub
 
-    Private Sub Application_Quit()
-        Dim oServ As Object
-        Dim cProc As Variant
-        Dim oProc As Object
+Private Sub Application_Quit()
+    Dim oServ As Object
+    Dim cProc As Variant
+    Dim oProc As Object
 
-        Set oServ = GetObject("winmgmts:")
-        Set cProc = oServ.ExecQuery("Select * from Win32_Process")
+    Set oServ = GetObject("winmgmts:")
+    Set cProc = oServ.ExecQuery("Select * from Win32_Process")
 
-        For Each oProc In cProc
-            If oProc.Name = "OutlookGoogleCalendarSync.exe" Then
-              oProc.Terminate (0)
-            End If
-        Next
-    End Sub
+    For Each oProc In cProc
+        If oProc.Name = "OutlookGoogleCalendarSync.exe" Then
+          oProc.Terminate (0)
+        End If
+    Next
 End Sub
 ```
