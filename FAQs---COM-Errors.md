@@ -101,7 +101,9 @@ eg `regasm %LOCALAPPDATA%\OutlookGoogleCalendarSync\app-2.8.0-beta\Microsoft.Off
 Alternatively, try the new [OGCS release that does not require the Outlook client](https://github.com/phw198/OutlookGoogleCalendarSync/discussions/1888).
 
 ## 0x80040155 - Interface not Registered
-This can be a particularly nasty problem. Follow through the steps:  
+This can be a particularly nasty problem.  
+If the following steps don't work or you are unable to implement them, and if you run the 64-bit version of Office, it may be worth simply [trying the 64-bit release](Install-Guide#64-bit-version) of OGCS.  
+
 **Register Ole32.dll**  
 Make sure part of Microsoft Office (the `Ole32.dll` file that is located in the `%windir%\System32` folder) is registered correctly in the Windows registry:
 1. Click `Start`, and then type `Command Prompt`, in appeared list, right-click `Command Prompt` and select `Run as Administrator`
