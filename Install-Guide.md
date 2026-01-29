@@ -22,7 +22,7 @@ There are two options for installing this synchronisation tool:-
 1. Unzip the file to a location of your choice
 1. Run the extracted `outlookgooglecalendarsync.exe` file to start the sync tool  
 
-⭐ It may be necessary to [unblock downloaded files](Known-Issues#windows-defender-smartscreen-protected-your-pc) so Windows Defender SmartSceen doesn't prevent running the application.
+⭐ It may be necessary to [unblock downloaded files](Known-Issues#user-content-windows-defender-smartscreen-protected-your-pc) so Windows Defender SmartSceen doesn't prevent running the application.
 
 ## 64-bit Version
 
