@@ -87,7 +87,7 @@ To unblock your **installer download**:
 2. If not, right-click the `OGCS_Setup.exe` file and select `Properties`
 3. In the bottom right hand corner, click the `Unblock` checkbox and then `OK`.  
 :closed_lock_with_key: You can confirm the file is authentic and safe as it will have been "signed" by the developer  
-<img height="450" alt="image" src="https://github.com/user-attachments/assets/d36ad081-8dcb-4fa9-9b7a-aeb78f16991d" />
+<img height="450" alt="image" src="https://github.com/user-attachments/assets/f4ed3069-0d4b-41cf-94f2-cba7047e1215" />
 <img height="450" alt="image" src="https://github.com/user-attachments/assets/53308c2c-5e70-4887-9400-3c90b9c70734" />
 
 4. Execute `OGCS_Setup.exe`
