@@ -73,19 +73,30 @@ These are numbers unique to a file and can help prove that a file has not been t
    * Right click the file and select `Properties` to view the CRC-32
 
 #### Windows Defender SmartScreen Protected Your PC
-![](https://user-images.githubusercontent.com/36067896/35723935-50ae0db0-07fc-11e8-9b61-4cde3e0b784e.png)
+When either attempting to run the installer or the portable application executable, you may be faced with this alert:-
+<img width="532" height="241" alt="image" src="https://github.com/user-attachments/assets/44c20804-f148-4c5f-83a0-a9bd387f010e" />
 
-This is normally the Windows 10 Edge browser marking files that are downloaded from the internet (especially executable files) as blocked by default. To unblock your OGCS download:
-1. For `Setup.exe` right-click the file and select `Properties`
-1. In the bottom right hand corner, click the `Unblock` button.
-1. Execute `Setup.exe`
+Don't worry, this is normally the Windows Edge browser marking files that are downloaded from the internet (especially executable files) as blocked by default. 
 
-If you are wanting to use the portable zip release, either double-click the `Windows Defender SmartScreen Unblock.ps1` file or follow these steps manually:
-1. `Winkey+R` and type `powershell`
-1. Change directory to the extracted files
+To unblock your **installer download**:
+1. For `OGCS_Setup.exe` you may be able to simply click `More info` and then `Run Anyway`
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/ccd66aa1-56e4-4b45-a182-5369e283969e" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/a873026f-104c-40c7-b4f5-8e6843e35df4" />
+
+2. If not, right-click the `OGCS_Setup.exe` file and select `Properties`
+3. In the bottom right hand corner, click the `Unblock` checkbox and then `OK`
+<img height="450" alt="image" src="https://github.com/user-attachments/assets/d36ad081-8dcb-4fa9-9b7a-aeb78f16991d" />
+
+4. Execute `OGCS_Setup.exe`
+
+To unblock the **portable zip release**:-
+1. After extracting the zip file contents, right-click the `OutlookGoogleCalendarSync.exe` file, select `Properties` and then check `Unblock` as per the above image
+1. If there is still a problem, try unblocking _all_ the extracted files. The fastest way to achieve this is:-
+    1. `Winkey+R` and type `powershell`
+    1. Change directory to the extracted files
 `cd C:\my\extracted\files\directory`
-1. `Get-ChildItem | Unblock-File`
-1. Now run OGCS by double clicking the executable.
+    1. `Get-ChildItem | Unblock-File`
+    1. Now run OGCS by double clicking the executable.
 
 ### Old Events Not Observing Daylight Saving
 As per issue [239](https://outlookgooglecalendarsync.codeplex.com/workitem/239), [1728](https://github.com/phw198/OutlookGoogleCalendarSync/issues/1728), Outlook [may not recalculate the new time properly](https://support.microsoft.com/en-us/kb/931667). In this case, you need to re-open the problematic appointment(s), change the start time, change it back and then save it. This should force Microsoft to recalculate the time, accounting for DST, local to you.
