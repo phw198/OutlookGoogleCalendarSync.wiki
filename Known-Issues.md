@@ -79,13 +79,16 @@ When either attempting to run the installer or the portable application executab
 Don't worry, this is normally the Windows Edge browser marking files that are downloaded from the internet (especially executable files) as blocked by default. 
 
 To unblock your **installer download**:
-1. For `OGCS_Setup.exe` you may be able to simply click `More info` and then `Run Anyway`
+1. For `OGCS_Setup.exe` you may be able to simply click `More info` and then `Run Anyway`  
+:closed_lock_with_key: You can confirm the file is authentic and safe as it will show the publishers name  
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/ccd66aa1-56e4-4b45-a182-5369e283969e" />
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/a873026f-104c-40c7-b4f5-8e6843e35df4" />
 
 2. If not, right-click the `OGCS_Setup.exe` file and select `Properties`
-3. In the bottom right hand corner, click the `Unblock` checkbox and then `OK`
+3. In the bottom right hand corner, click the `Unblock` checkbox and then `OK`.  
+:closed_lock_with_key: You can confirm the file is authentic and safe as it will have been "signed" by the developer  
 <img height="450" alt="image" src="https://github.com/user-attachments/assets/d36ad081-8dcb-4fa9-9b7a-aeb78f16991d" />
+<img height="450" alt="image" src="https://github.com/user-attachments/assets/53308c2c-5e70-4887-9400-3c90b9c70734" />
 
 4. Execute `OGCS_Setup.exe`
 
