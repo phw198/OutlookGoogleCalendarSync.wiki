@@ -10,6 +10,7 @@
    - [Windows Defender SmartScreen Protected Your PC](#windows-defender-smartscreen-protected-your-pc)
 - [Old Events Not Observing Daylight Saving](#old-events-not-observing-daylight-saving)
 - [Outlook Spam/Junk Mail Interference](#outlook-spamjunk-mail-interference)
+- [The Application Looks Blurry on a 4k Monitor](#the-application-looks-blurry-on-a-4k-monitor)
 
 ### Why Won't OGCS Upgrade? I Know There's a Later Version Released!
 If the later version has only just been released, it is usually rolled out gradually over the course of a week. If you wish to upgrade more quickly, the setup file can be downloaded manually - see the wiki [Upgrading](Upgrading) section for more details.
@@ -112,3 +113,12 @@ As per [Issue 1072](https://github.com/phw198/OutlookGoogleCalendarSync/issues/1
 1. In the Explorer window, find your `settings.xml` file and open in an editor
 1. Find the `DisconnectOutlookBetweenSync` line and change the value from `false` to `true`
 1. Save and start OGCS
+
+### The Application Looks Blurry on a 4k Monitor
+
+Currently, the best workaround is likely: 
+1. Right-click the `outlookgooglecalendarsync.exe` file and select `Properties`
+2. Click the `Compatibility` tab and then the `Change high DPI settings` button
+3. Check "Override high DPI scaling behaviour. Scaling performed by:" and select `Application`
+
+<img width="408" height="497" alt="Image" src="https://github.com/user-attachments/assets/3ecfd395-ee87-4e53-9d94-da129c29663b" />
