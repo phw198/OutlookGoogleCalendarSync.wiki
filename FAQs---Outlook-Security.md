@@ -1,9 +1,10 @@
 | [FAQs](FAQs) > Outlook Security |
 |:--- 
 
-:star2: Syncing attendees may make these pop-ups occur more often. If you don't need them synced, uncheck the `Attendees` box under `Sync Options` on the `Settings` tab.  
-  
-:star2: If you have OGCS set to start on system startup, and have already followed the configuration advice below, try adding a delay (eg. 300 seconds) - it seems it can take a while for Outlook to work out if it has the latest virus definitions or not.
+> [!TIP] 
+> :star2: If you have OGCS set to start on system startup, and have already followed the configuration advice below, try adding a delay (eg. 300 seconds) - it seems it can take a while for Outlook to work out if it has the latest virus definitions or not.
+> 
+> :star2: Syncing attendees may make these pop-ups occur more often. If you don't need them synced, uncheck the `Attendees` box under `Sync Options` on the `Settings` tab.  
 
 ## Why am I getting Outlook security pop-ups?
 <img src="https://github.com/phw198/OutlookGoogleCalendarSync/raw/master/docs/images/wiki/oom_security_popup.png" align="right" alt="A program is trying to access email address information stored in Outlook. If this is unexpected, click Deny and verify your antivirus software is up-to-date. For more information about email safety and how you might be able to avoid getting this warning, click Help. Allow access for 1 minute."/>
