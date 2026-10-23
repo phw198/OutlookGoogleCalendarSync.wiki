@@ -67,7 +67,9 @@ To test a hotfix:
 * On the "About" tab double-click the "Running From" value to open the path in Windows Explorer
    * The directory will be something like: `C:\Users\<userid>\AppData\Local\OutlookGoogleCalendarSync\app-<release>`  
 
-:hand: It is important you carry out the below instructions in this directory, eg `app-2.7.8-alpha` and **not** the parent directory `C:\Users\<userid>\AppData\Local\OutlookGoogleCalendarSync\`
+> [!IMPORTANT]
+> The below instructions must be carried out in this `app-<release>` directory, eg `app-2.7.8-alpha` and  
+> **not** the parent directory `C:\Users\<userid>\AppData\Local\OutlookGoogleCalendarSync\`
 
 * Exit the OGCS application
 * Copy or rename your existing `OutlookGoogleCalendarSync.exe` file
