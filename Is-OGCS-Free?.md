@@ -47,3 +47,18 @@ Don't worry - if this happens, just email me (preferably with the PayPal donatio
 Any donation or subscription is associated with the email address of the Google account with which you are using OGCS to sync your calendar. Therefore, if you reinstall OGCS onto a new computer, as long as you sync to the **same Google account** the ability to hide the splash screen and/or your subscription will retained.
 
 If you still have access to your old computer, you may wish to [migrate your OGCS  configuration](Upgrading#migrating-to-new-computer) too.
+
+## How Can I Cancel A Subscription?
+
+When setting up an OGCS subscription, you have authorised PayPal to pay on your behalf on a regular schedule. PayPal calls a subscription a _recurring payment_, though often it is also referred to as an "automatic payment" or a "pre-approved payment". 
+
+Managing your recurring payments is simple and you can choose to cancel your subscription at any time before the next payment is due:-
+
+1. [Log in to your PayPal personal account](https://www.paypal.com/myaccount/summary)
+1. Click the settings cog icon in the top-right corner
+1. Select the `Payments` tab
+1. Click [Automatic payments](https://www.paypal.com/myaccount/autopay/)
+1. Find the payment for `OGCS` or `Paul Woolcock`
+1. Click `Cancel`
+1. Confirm by selecting `Cancel Automatic Payments`
+1. The status will update to `Inactive`
